@@ -1,0 +1,1453 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Journey of Tompel 2</title>
+<meta name="description" content="Ikuti kelanjutan kisah kocak Fatih dan kekuatan tompel sakti di Journey of Tompel 2! Tantang Dani by one di Mobile Legends!">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Journey of Tompel 2">
+<meta property="og:title" content="Journey of Tompel 2 — Game Interaktif Ala iPhone">
+<meta property="og:description" content="Ikuti kelanjutan kisah kocak Fatih dan kekuatan tompel sakti di Journey of Tompel 2!">
+<meta property="og:image" content="https://i.pinimg.com/736x/f7/36/54/f736545eee3409dc719c057296ad6902.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Journey of Tompel 2 — Game Interaktif Ala iPhone">
+<meta name="twitter:description" content="Ikuti kelanjutan kisah kocak Fatih dan kekuatan tompel sakti di Journey of Tompel 2!">
+<meta name="twitter:image" content="https://i.pinimg.com/736x/f7/36/54/f736545eee3409dc719c057296ad6902.jpg">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* layout: one iOS-style handset, centred; story plays inside its apps */
+:root{color-scheme:dark;--ground:#000;--ink:#fff;--mute:#98989f;--panel:#1c1c1e;--bubble:#26262a;--blue:#0a84ff;--bad:#ff453a;--ok:#30d158;--glass:rgba(255,255,255,.17);--line:rgba(255,255,255,.12);
+--body:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter",system-ui,sans-serif}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;padding:0;overflow:hidden}
+body{background:var(--ground);color:var(--ink);font:15px/1.4 var(--body);display:flex;align-items:center;justify-content:center;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation;padding:0}
+button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+#phone{position:relative;width:100%;max-width:390px;height:100%;max-height:800px;border-radius:48px;border:4px solid #3a3a3c;overflow:hidden;display:flex;flex-direction:column;background:#000}
+#phone.wall{background:radial-gradient(120% 70% at 20% 10%,#5b6cff,transparent 60%),radial-gradient(110% 70% at 90% 55%,#ff6fa5,transparent 60%),linear-gradient(#1b1f4a,#3b1650)}
+#bar{display:flex;justify-content:space-between;align-items:center;padding:12px 24px 6px;font-weight:600;font-size:15px;position:relative}
+#bar::before{content:"";position:absolute;left:50%;top:9px;width:104px;height:28px;margin-left:-52px;background:#000;border-radius:20px}
+#sys{display:flex;gap:6px;align-items:flex-end}
+.sig{display:flex;gap:2px;align-items:flex-end}.sig i{width:3px;background:var(--ink);border-radius:1px}
+.bat{width:25px;height:12px;border:1px solid var(--mute);border-radius:4px;padding:1px}.bat i{display:block;height:100%;width:25%;background:var(--bad);border-radius:2px}
+#homebar{height:22px;display:flex;justify-content:center;align-items:center;flex:none}#homebar::after{content:"";width:130px;height:5px;border-radius:9px;background:var(--ink)}
+#view{flex:1;min-height:0;display:flex;flex-direction:column}
+h1,h2{margin:0;text-wrap:balance}
+.center{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;padding:24px 16px 6px;text-align:center}
+.date{font-size:18px;font-weight:600}
+.clock{font-size:92px;line-height:1;font-weight:200;font-variant-numeric:tabular-nums}
+.center h1{font-size:17px;font-weight:600;opacity:.8}
+.glass{background:var(--glass);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border-radius:22px;padding:12px 14px;width:100%;text-align:left}
+.center .glass{margin-top:20px}
+#lock{touch-action:none;user-select:none;cursor:grab}
+#swipe{margin-top:auto;width:100%;font-size:13px;opacity:.85;touch-action:none}
+.round{display:flex;justify-content:space-between;width:100%;padding:0 20px;font-size:22px}.round span{width:50px;height:50px;border-radius:50%;background:var(--glass);display:grid;place-items:center}
+.apps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px 8px;padding:22px 16px;align-content:start}
+.app{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:12px;position:relative;min-width:0}
+.app span{width:60px;height:60px;border-radius:15px;display:grid;place-items:center;font-size:30px;background:var(--g);overflow:hidden}
+.app span.full svg{width:100%;height:100%}
+.app span img{width:100%;height:100%;object-fit:cover;display:block}
+.app b{position:absolute;top:-6px;right:calc(50% - 38px);background:var(--bad);border-radius:99px;min-width:22px;line-height:22px;font-size:13px;font-weight:500}
+.app small{max-width:74px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block;text-align:center}
+.widget{margin:0 16px}.grow{flex:1}
+.dock{display:grid;grid-template-columns:repeat(4,1fr);margin:0 10px;padding:13px 6px;border-radius:32px;background:var(--glass);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}.dock .app small{display:none}
+header{display:grid;grid-template-columns:80px 1fr 80px;align-items:center;padding:6px 12px 10px;border-bottom:1px solid var(--line)}
+header button{color:var(--blue);font-size:16px;text-align:left}
+header h2{font-size:16px;font-weight:600;text-align:center;min-width:0}
+.scroll{flex:1;min-height:0;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:6px}
+.msg{max-width:80%;background:var(--bubble);padding:8px 13px;border-radius:19px;align-self:flex-start;font-size:16px}
+.who{font-size:11px;color:var(--mute);margin:6px 0 -3px 12px}
+.msg.me{align-self:flex-end;background:var(--blue)}
+.nar{align-self:center;text-align:center;color:var(--mute);font-size:12px;max-width:90%;margin:6px 0}
+.card{background:var(--panel);border-radius:12px;padding:12px 14px;flex:none}
+.actions{display:flex;flex-direction:column;gap:8px;padding:8px 14px 4px}
+.btn{background:var(--blue);border-radius:22px;padding:11px 14px;font-weight:600}
+.btn.alt{background:var(--panel)}
+.btn.bad{background:var(--bad)}
+#stage{display:block;margin:6px auto;width:120px;height:120px;flex:none;border-radius:50%;background:linear-gradient(#8e8e9a,#55555f)}
+.words{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.words .btn{padding:8px 12px}
+.meter{height:8px;background:var(--panel);border-radius:99px;overflow:hidden}.meter i{display:block;height:100%;width:0;background:var(--ok)}
+.shake{animation:shake .4s 3}@keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+@media(prefers-reduced-motion:reduce){.shake{animation:none}}
+/* light handset: widgets, icon grid, photo sheet, dock */
+:root{color-scheme:light;--ink:#111;--mute:#7c7c82;--panel:#f1f1f4;--bubble:#e9e9eb;--blue:#0a84ff;--glass:rgba(255,255,255,.65);--line:#e3e3e7}
+body{background:#0e0d12;color:var(--ink)}
+#phone{background:#f7f7f9;border:9px solid #17161b;outline:2px solid #3a3a40;max-height:790px}
+#phone.wall{background:#f7f7f9}
+#phone.locked{background:linear-gradient(#aebcf5,#f3d3e4);}
+#bar::before{background:#000}
+.sig i{background:var(--ink)}
+#homebar::after{background:#000}
+#view{overflow:hidden}
+.glass,.dock{background:var(--glass);box-shadow:0 2px 12px rgba(0,0,0,.07)}
+.round span{background:rgba(255,255,255,.55)}
+.msg.me{color:#fff}
+.btn{color:#fff}.btn.alt{color:var(--ink);background:var(--bubble)}
+.widgets{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px 18px 0;flex:none}
+.w{border-radius:20px;height:128px;padding:10px 12px;box-shadow:0 2px 12px rgba(0,0,0,.07);background:#fff;overflow:hidden}
+.weather{background:linear-gradient(#5a6fe0,#8a9df0);color:#fff;display:flex;flex-direction:column;font-weight:600;font-size:12px}
+.weather big{font-size:38px;font-weight:200;line-height:1.1}.weather span:last-child{margin-top:auto}
+.cal b{color:#ff3b30;font-size:11px;display:block}
+.cal div{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:9px;line-height:15px}.cal i{font-style:normal}.cal i.red{color:#ff3b30}.cal i.now{background:#ff3b30;color:#fff;border-radius:50%}
+.apps{padding:14px 12px 0;gap:12px 6px;flex:none}
+.app{color:var(--ink);font-size:11px}
+.app span{width:52px;height:52px;border-radius:13px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.app svg{width:34px;height:34px}
+.app b{color:#fff;right:calc(50% - 34px)}
+.sheet{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:8px;margin:12px 40px 8px}
+.sheet figure{margin:0;min-height:0;border:1px solid var(--line);background:#fff;padding:4px;display:flex;flex-direction:column;align-items:center}
+.sheet svg{flex:1;min-height:0;width:100%;height:auto;margin:0;border-radius:0;background:#d8d8dc;filter:grayscale(1)}
+.sheet figcaption{font-size:8px;color:var(--mute)}
+.glass.hint{width:auto;margin:10px 18px 0;padding:7px 12px;font-size:12px;border-radius:14px;flex:none}
+.dock{margin:0 10px;padding:12px 6px;flex:none;border-radius:28px}
+@media(max-height:660px){.sheet{visibility:hidden}.w{height:112px}}
+/* dark mode */
+:root{color-scheme:dark;--ink:#fff;--mute:#98989f;--panel:#1c1c1e;--bubble:#26262a;--glass:rgba(70,70,82,.45);--line:#2c2c2e}
+#phone,#phone.wall{background:#000}
+#phone.wall{background:radial-gradient(100% 55% at 15% 5%,#26306b,transparent),radial-gradient(100% 60% at 95% 70%,#4a1c46,transparent),#08080d}
+#phone.locked{background:linear-gradient(#10163a,#2c1233)}
+#bar::before,#homebar::after{box-shadow:none}#homebar::after{background:#fff}
+.w{background:#1c1c1e}.weather{background:linear-gradient(#1d2b6b,#3a4a9c)}
+.round span{background:rgba(255,255,255,.14)}
+.sheet figure{background:#1c1c1e}.sheet svg{background:#3a3a3c}
+.app span{width:56px;height:56px;border-radius:23%;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.18)}
+.app svg{width:40px;height:40px}
+.msg.me,.btn{color:#fff}.btn.alt{color:#fff}
+/* browser */
+.web{flex:1;min-height:0;overflow:auto;padding:18px 16px;display:flex;flex-direction:column;gap:10px}
+.web h2{font-size:24px}.web p{margin:0 0 6px;color:var(--mute);font-size:13px}
+.cp{display:flex;gap:12px;align-items:center;text-align:left;background:var(--panel);border-radius:14px;padding:12px;flex:none}
+.cp i{font-style:normal;width:34px;height:34px;flex:none;border-radius:9px;background:var(--blue);display:grid;place-items:center;font-weight:600}
+.cp small{display:block;color:var(--mute)}.cp:disabled{opacity:.45;cursor:default}.cp:disabled i{background:#48484a}
+.chrome{background:var(--panel);padding:10px 14px 2px;flex:none}
+.url{display:flex;justify-content:space-between;background:#2c2c2e;border-radius:12px;padding:9px 12px;font-size:14px}
+.tools{display:flex;justify-content:space-between;padding:6px 8px 0}.tools button{color:var(--blue);width:40px;height:36px}.tools button:disabled{color:#55555a;cursor:default}
+.tools svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+/* app open/close motion */
+#view{position:relative;z-index:1;transform-origin:0 0}
+#view.inapp{background:#000}
+#bar,#homebar{z-index:3}#homebar{position:relative}
+.ghost{position:absolute;inset:0;pointer-events:none}
+.ghost.bg{z-index:0;background:radial-gradient(100% 55% at 15% 5%,#26306b,transparent),radial-gradient(100% 60% at 95% 70%,#4a1c46,transparent),#08080d}
+.ghost.top{z-index:2}
+.gv{position:absolute;display:flex;flex-direction:column;overflow:hidden;transform-origin:0 0}
+.top .gv{background:#000}
+/* wallpaper */
+:root{--wall:url("https://i.pinimg.com/736x/f7/36/54/f736545eee3409dc719c057296ad6902.jpg")}
+#phone.wall,.ghost.bg{background:linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.12) 45%,rgba(0,0,0,.35)),var(--wall) center/cover #08080d}
+#phone.locked{background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,0) 35%,rgba(0,0,0,.5)),var(--wall) center/cover #08080d}
+.glass,.dock{background:rgba(25,20,30,.55)}
+#lock{text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.center .glass{margin-top:auto}#swipe{margin-top:10px}
+.app small{text-shadow:0 1px 4px #000}
+/* app screens */
+.ios{flex:1;min-height:0;display:flex;flex-direction:column;--tint:#0a84ff}
+.ios.notes{--tint:#e0a100}.ios.files,.ios.maps{--tint:#b78cff}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:6px 16px;color:var(--tint);font-size:18px;flex:none}
+.ios button{color:inherit}.ios .nav button,.map #back{color:var(--tint);font-size:16px}
+.body{flex:1;min-height:0;overflow:auto;padding:0 12px 12px}
+.ios h1{font-size:30px;font-weight:700;padding:0 4px 8px}.photos h1{padding:0 16px 8px;flex:none}
+.ios h3{font-size:17px;margin:18px 4px 8px}.ios p{padding:0 4px;white-space:pre-wrap}
+.search{background:#1c1c1e;color:var(--mute);border-radius:10px;padding:7px 10px;margin-bottom:10px;flex:none}
+/* iMessage / Pesan ala iPhone */
+.msgs .nav{padding:6px 16px 2px}
+.msgs .edit-pill{background:#1c1c1e;color:#fff;font-size:14px;font-weight:500;padding:5px 13px;border-radius:99px}
+.msgs .compose-btn{width:32px;height:32px;border-radius:50%;background:#1c1c1e;color:var(--blue);display:grid;place-items:center}
+.msgs .search{display:flex;align-items:center;justify-content:space-between;background:#1c1c1e;border-radius:11px;padding:7px 11px;margin-bottom:6px;font-size:15px}
+.row{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:0 2px}
+.row:active{opacity:.7}
+.dot{width:10px;height:10px;border-radius:50%;flex:none}.row.new .dot{background:#0a84ff}
+.ava{width:48px;height:48px;border-radius:50%;background:linear-gradient(180deg,#8e8e93,#636366);color:#fff;display:grid;place-items:center;font-size:21px;font-weight:600;flex:none;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.15)}
+.txt{flex:1;min-width:0;border-bottom:1px solid var(--line);padding:11px 0}
+.row:last-child .txt{border-bottom:0}
+.txt b{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:16px;font-weight:600}.txt small{color:var(--mute);font-weight:400;font-size:13px;flex:none}
+.txt>span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--mute);font-size:14px;line-height:1.3;margin-top:2px}
+/* ruang obrolan iMessage */
+.im-head{display:grid;grid-template-columns:72px 1fr 72px;align-items:center;padding:4px 12px 8px;background:rgba(28,28,30,.72);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--line);flex:none}
+.im-back{display:inline-flex;align-items:center;gap:2px;color:var(--blue);font-size:16px;font-weight:500}
+.im-back b{background:var(--blue);color:#fff;font-size:11px;font-weight:600;padding:1px 6px;border-radius:99px;margin-left:2px}
+.im-center{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0}
+.im-ava{width:34px;height:34px;border-radius:50%;background:linear-gradient(180deg,#8e8e93,#636366);display:grid;place-items:center;font-size:16px;font-weight:600;color:#fff}
+.im-name{font-size:12px;font-weight:600;color:#fff;display:flex;align-items:center;gap:2px;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.im-name span{color:var(--mute);font-size:13px}
+.im-cam{justify-self:end;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.08);color:var(--blue);display:grid;place-items:center}
+.im-log{flex:1;min-height:0;overflow:auto;padding:10px 14px 12px;display:flex;flex-direction:column;gap:4px}
+.im-stamp{align-self:center;text-align:center;color:var(--mute);font-size:11px;font-weight:500;margin:6px 0 8px;line-height:1.35}
+.im-stamp b{display:block;font-weight:600;color:#aeaeb2}
+.im-row{display:flex;align-items:flex-end;gap:7px;max-width:84%}
+.im-row.in{align-self:flex-start}
+.im-row.out{align-self:flex-end;justify-content:flex-end}
+.im-mini-ava{width:26px;height:26px;border-radius:50%;background:#3a3a3c;color:#fff;font-size:11px;font-weight:600;display:grid;place-items:center;flex:none;margin-bottom:2px}
+.im-bubble{position:relative;padding:8px 13px;border-radius:18px;font-size:15px;line-height:1.35;word-wrap:break-word}
+.im-row.in .im-bubble{background:#26262a;color:#fff;border-bottom-left-radius:5px}
+.im-row.in .im-bubble::before{content:"";position:absolute;left:-6px;bottom:0;width:12px;height:14px;background:#26262a;border-bottom-right-radius:12px;clip-path:path("M12 0 L12 14 L0 14 Q7 12 8 0 Z")}
+.im-row.out .im-bubble{background:#0a84ff;color:#fff;border-bottom-right-radius:5px}
+.im-row.out .im-bubble::before{content:"";position:absolute;right:-6px;bottom:0;width:12px;height:14px;background:#0a84ff;border-bottom-left-radius:12px;clip-path:path("M0 0 L0 14 L12 14 Q5 12 4 0 Z")}
+.im-who{font-size:11px;color:var(--mute);margin:7px 0 2px 35px;font-weight:500}
+.im-status{align-self:flex-end;font-size:11px;color:var(--mute);margin:1px 4px 4px 0;font-weight:500}
+.im-typing{display:inline-flex;align-items:center;gap:4px;padding:11px 14px;min-height:34px}
+.im-typing i{width:7px;height:7px;border-radius:50%;background:#98989f;display:block;animation:imDot 1.2s infinite ease-in-out}
+.im-typing i:nth-child(2){animation-delay:.2s}
+.im-typing i:nth-child(3){animation-delay:.4s}
+@keyframes imDot{0%,60%,100%{transform:translateY(0);opacity:.45}30%{transform:translateY(-4px);opacity:1}}
+.im-nar{align-self:center;text-align:center;color:#aeaeb2;background:rgba(44,44,46,.65);padding:5px 12px;border-radius:12px;font-size:12px;max-width:88%;margin:7px 0}
+.im-foot{padding:6px 12px 6px;background:#000;border-top:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column;gap:8px;flex:none}
+.im-bar{display:flex;align-items:center;gap:8px}
+.im-plus{width:30px;height:30px;border-radius:50%;background:#26262a;color:#98989f;font-size:20px;display:grid;place-items:center;flex:none}
+.im-pill{flex:1;min-width:0;border:1px solid #3a3a3c;border-radius:18px;padding:6px 12px;display:flex;align-items:center;justify-content:space-between;color:var(--mute);font-size:14px;background:#111113;gap:6px}
+.im-pill .im-draft{flex:1;min-width:0;color:#fff;white-space:pre-wrap;overflow-wrap:anywhere}
+.im-pill .im-draft.empty{color:var(--mute)}
+.im-caret{display:inline-block;width:2px;height:15px;background:var(--blue);vertical-align:middle;margin-left:1px;animation:blink .8s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.im-send-ico{width:24px;height:24px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700;flex:none;transition:transform .12s}
+.im-send-ico.pop{transform:scale(1.22);background:#30d158}
+/* papan ketik iOS animasi */
+.ios-kb{background:#1c1c1e;padding:6px 4px 6px;border-top:1px solid #2c2c2e;display:none;flex-direction:column;gap:6px;user-select:none}
+.ios-kb.show{display:flex}
+.kb-row{display:flex;justify-content:center;gap:5px}
+.kb-k{background:#48484a;color:#fff;border-radius:5px;height:33px;min-width:29px;flex:1;max-width:34px;display:grid;place-items:center;font-size:16px;font-weight:400;box-shadow:0 1px 0 #000;transition:background .06s,transform .06s}
+.kb-k.fn{background:#2c2c2e;max-width:42px;font-size:13px}
+.kb-k.sp{max-width:165px;font-size:13px}
+.kb-k.ret{background:#2c2c2e;max-width:68px;font-size:13px}
+.kb-k.hit{background:#8e8e93;color:#000;transform:translateY(-2px) scale(1.08)}
+.kb-k.ret.hit{background:var(--blue);color:#fff}
+.group{background:#1c1c1e;border-radius:14px;overflow:hidden;flex:none}
+.item{display:flex;gap:12px;align-items:center;width:100%;text-align:left;padding:11px 14px;border-bottom:1px solid var(--line)}
+.item:last-child{border:0}.item i{font-style:normal}.item span{min-width:0}.item b{display:block;font-weight:600}
+.item small{display:block;color:var(--mute);font-size:12px}.note b+small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.foot{text-align:center;font-size:11px;padding:8px;border-top:1px solid var(--line);flex:none}
+.map{flex:1;min-height:90px;position:relative;overflow:hidden;background:#1a1b0c repeating-linear-gradient(90deg,transparent 0 78px,#000 78px 83px);}
+.map::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(transparent 0 62px,#000 62px 67px)}
+.map #back{position:absolute;top:8px;left:10px;z-index:2;background:#1c1c1e;border-radius:10px;padding:6px 12px}
+.park{position:absolute;right:6%;top:8%;width:34%;height:28%;background:#06330c;border-radius:14px}
+.river{position:absolute;left:-10%;width:120%;top:55%;height:46px;background:#1b3b62;transform:rotate(-13deg)}
+.pin{position:absolute;left:50%;top:42%;font-size:32px;transform:translate(-50%,-80%);transition:left .4s,top .4s}
+.sheetbar{background:#121216;border-radius:18px 18px 0 0;padding:12px 12px 4px;max-height:58%;overflow:auto;flex:none}
+.sheetbar>small{color:var(--mute);display:block;margin:6px 4px}
+.quick{display:flex;gap:20px;padding:2px 6px 6px}.quick span{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px}
+.quick i{font-style:normal;width:42px;height:42px;border-radius:50%;background:#26262a;display:grid;place-items:center}
+.photos .body{padding:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.grid button{aspect-ratio:1;min-width:0;overflow:hidden}.grid svg,.grid img,.big svg,.big img{display:block;width:100%;height:100%}.grid img{object-fit:cover}
+.big{flex:1;min-height:0;padding:12px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px}.big svg,.big img{height:auto;max-width:100%;max-height:calc(100% - 28px);object-fit:contain;border-radius:10px}
+.chip{background:#2c2c2e;color:#fff;border-radius:99px;padding:3px 14px;font-size:14px}
+.seg{display:flex;justify-content:center;gap:4px;margin:8px auto 2px;background:#1c1c1e;border-radius:99px;padding:4px;font-size:12px;flex:none}
+.seg>*{padding:5px 14px;border-radius:99px}.seg b{background:#3a3a3c}
+.tabs{display:flex;justify-content:space-around;text-align:center;font-size:10px;color:var(--mute);border-top:1px solid var(--line);padding:6px 0 0;flex:none}.tabs b{color:var(--tint)}
+#homebar{cursor:pointer;touch-action:none}
+/* notification banner */
+.banner{position:absolute;z-index:6;left:10px;right:10px;top:44px;display:flex;gap:12px;align-items:center;text-align:left;padding:12px 15px;border-radius:26px;background:rgba(38,38,42,.88);color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.55),inset 0 0 0 .5px rgba(255,255,255,.16);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);touch-action:none;animation:drop .45s cubic-bezier(.2,.9,.25,1.1)}
+.banner>span:last-child{flex:1;min-width:0}
+.bi{width:42px;height:42px;flex:none;border-radius:11px;overflow:hidden;background:linear-gradient(#6cf07f,#12b930);display:grid;place-items:center}
+.bi img{width:100%;height:100%;object-fit:cover;display:block}
+.banner .b-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:1px}
+.banner .b-top b{font-size:15px;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.banner .b-top em{font-style:normal;color:#98989f;font-size:12px;flex:none}
+.banner .b-msg{display:block;font-size:14px;color:rgba(255,255,255,.92);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}
+@keyframes drop{from{transform:translateY(-150%)}}
+@media(prefers-reduced-motion:reduce){.banner{animation:none}}
+#sys{align-items:center}.net{font-size:13px;font-weight:600;line-height:1}.bat i{width:85%;background:#fff}
+/* layar aplikasi menutupi seluruh HP; status bar dan garis home menumpang di atasnya */
+#view,.gv{position:absolute;inset:0;padding:40px 0 22px}
+#bar{position:absolute;top:0;left:0;right:0;height:40px}
+#homebar{position:absolute;left:0;right:0;bottom:0}
+/* kalkulator */
+.calc .out{flex:1;min-height:60px;display:flex;align-items:flex-end;justify-content:flex-end;padding:0 24px 6px;font-weight:200;line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;padding:6px 16px 10px;flex:none}
+.keys button{aspect-ratio:1;min-width:0;border-radius:99px;background:#333336;font-size:30px;color:#fff}
+.keys .fn{background:#a5a5aa;color:#000;font-size:25px}.keys .op{background:#ff9f0a;font-size:36px}.keys .op.on{background:#fff;color:#ff9f0a}
+.keys .zero{grid-column:span 2;aspect-ratio:auto;text-align:left;padding-left:30px}
+.keys button:active{filter:brightness(1.35)}
+@media(max-height:660px){.keys{gap:8px;padding:4px 44px}.keys button{font-size:24px}}
+@media(max-width:480px){
+ body{padding:0}
+ #phone{max-width:100%;max-height:100dvh;height:100dvh;border:0;outline:0;border-radius:0}
+}
+#homebar{cursor:grab;height:26px}
+/* pengaturan ala iOS */
+.settings .group{margin-bottom:14px}
+.profile-row{display:flex;align-items:center;gap:12px;padding:12px 14px;width:100%;text-align:left}
+.fa-ava{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,#8e8e93,#636366);color:#fff;font-size:21px;font-weight:600;display:grid;place-items:center;flex:none;letter-spacing:.5px}
+.profile-info{flex:1;min-width:0}
+.profile-info b{display:block;font-size:18px;font-weight:600}
+.profile-info small{display:block;color:var(--mute);font-size:12px;line-height:1.3;margin-top:2px}
+.s-ico{width:28px;height:28px;border-radius:7px;display:grid;place-items:center;flex:none;color:#fff}
+.s-ico svg{width:17px;height:17px}
+.s-row{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);font-size:15px}
+.s-row:last-child{border:0}
+.s-row .lbl{flex:1;min-width:0}
+.s-row .val{color:var(--mute);font-size:14px}
+.chev{color:#636366;font-size:18px;font-weight:600;line-height:1;margin-left:2px}
+.gen-hero{background:#1c1c1e;border-radius:18px;padding:18px 16px;margin-bottom:14px}
+.gen-hero .g-badge{width:52px;height:52px;border-radius:13px;background:#8e8e93;display:grid;place-items:center;margin-bottom:12px;color:#fff}
+.gen-hero .g-badge svg{width:32px;height:32px}
+.gen-hero h2{font-size:20px;font-weight:700;margin-bottom:6px}
+.gen-hero p{margin:0;padding:0;color:var(--mute);font-size:13px;line-height:1.4;white-space:normal}
+.back-pill{width:34px;height:34px;border-radius:50%;background:#1c1c1e;display:grid;place-items:center;font-size:20px;font-weight:600}
+.about-nav{display:grid;grid-template-columns:40px 1fr 40px;align-items:center;padding:6px 16px 12px;flex:none}
+.about-nav h2{text-align:center;font-size:17px;font-weight:600}
+.a-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-bottom:1px solid var(--line);font-size:15px}
+.a-row:last-child{border:0}
+.a-row .val{color:var(--mute);font-size:14px;display:flex;align-items:center;gap:4px;text-align:right}
+/* telepon ala iOS */
+.phone-app{--tint:#0a84ff}
+.p-rec{display:flex;align-items:center;justify-content:space-between;padding:10px 4px;border-bottom:1px solid var(--line);width:100%;text-align:left}
+.p-rec:last-child{border:0}
+.p-rec .p-name{font-size:16px;font-weight:600;display:block}
+.p-rec.miss .p-name{color:var(--bad)}
+.p-rec small{color:var(--mute);font-size:12px;display:block}
+.p-rec .p-time{color:var(--mute);font-size:13px;display:flex;align-items:center;gap:6px;flex:none}
+.p-info{width:18px;height:18px;border-radius:50%;border:1.3px solid var(--blue);color:var(--blue);font-size:11px;display:inline-grid;place-items:center;font-weight:600}
+.kp-wrap{flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding:0 28px 10px}
+.kp-num{min-height:46px;font-size:32px;font-weight:300;text-align:center;letter-spacing:1px;margin-bottom:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 18px;justify-items:center}
+.kp-btn{width:68px;height:68px;border-radius:50%;background:#26262a;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff}
+.kp-btn:active{background:#48484a}
+.kp-btn b{font-size:28px;font-weight:400;line-height:1}
+.kp-btn small{font-size:9px;letter-spacing:1.5px;color:#fff;opacity:.85;margin-top:2px;height:11px}
+.kp-call{width:68px;height:68px;border-radius:50%;background:#30d158;display:grid;place-items:center;color:#fff}
+.kp-call:active{filter:brightness(1.2)}
+.kp-del{width:68px;height:68px;display:grid;place-items:center;color:var(--mute);font-size:20px}
+.p-tabs{display:flex;justify-content:space-around;border-top:1px solid var(--line);padding:6px 4px 2px;background:#0c0c0e;flex:none}
+.p-tabs button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;color:var(--mute);min-width:56px}
+.p-tabs button.on{color:var(--blue)}
+.p-tabs svg{width:20px;height:20px}
+.call-modal{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:34px 20px 28px;background:radial-gradient(circle at 50% 25%,#262b38,#0a0a0d);text-align:center}
+.call-end{width:66px;height:66px;border-radius:50%;background:var(--bad);display:grid;place-items:center;color:#fff}
+/* surel / mail ala iOS */
+.mail-app{--tint:#0a84ff}
+.m-row{display:flex;gap:10px;padding:11px 4px;border-bottom:1px solid var(--line);width:100%;text-align:left;align-items:flex-start}
+.m-row:last-child{border:0}
+.m-dot{width:9px;height:9px;border-radius:50%;background:var(--blue);margin-top:6px;flex:none}
+.m-dot.read{background:transparent}
+.m-body{flex:1;min-width:0}
+.m-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.m-top b{font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.m-top small{color:var(--mute);font-size:12px;flex:none}
+.m-sub{font-size:13px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:1px 0}
+.m-pre{font-size:13px;color:var(--mute);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3}
+.m-foot{display:flex;justify-content:space-between;align-items:center;padding:8px 16px 2px;border-top:1px solid var(--line);font-size:11px;color:var(--mute);flex:none}
+.m-foot svg{width:20px;height:20px;color:var(--blue)}
+.m-detail-head{padding:12px 4px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.m-detail-top{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.m-ava{width:38px;height:38px;border-radius:50%;background:#3a3a3c;display:grid;place-items:center;font-weight:600;font-size:14px;flex:none}
+.m-detail-subj{font-size:18px;font-weight:700;line-height:1.25}
+/* layar rating & evaluasi akhir */
+.rate-box{background:var(--panel);border-radius:20px;padding:18px 16px;display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.rate-box h3{margin:0;font-size:18px;text-align:center}
+.rate-box p{margin:0;color:var(--mute);font-size:13px;text-align:center}
+.stars{display:flex;justify-content:center;gap:6px}
+.stars button{font-size:32px;line-height:1;color:#48484a;transition:transform .15s,color .15s;padding:4px}
+.stars button.on{color:#ffd60a;transform:scale(1.08)}
+.r-field{display:flex;flex-direction:column;gap:5px;text-align:left}
+.r-field label{font-size:12px;color:var(--mute);font-weight:500}
+.r-field input,.r-field textarea{width:100%;background:#2c2c2e;border:1px solid var(--line);border-radius:12px;padding:10px 12px;color:#fff;font:inherit;font-size:14px;outline:none}
+.r-field input:focus,.r-field textarea:focus{border-color:var(--blue)}
+.r-field textarea{min-height:74px;resize:vertical}
+.r-err{color:var(--bad);font-size:12px;text-align:center;min-height:16px}
+/* tampilan pembatasan orang tua MLBB & pertandingan */
+.ml-arena{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-between;padding:14px 16px;background:radial-gradient(circle at 50% 25%,#1b3a6b,#090d1a);text-align:center}
+.ml-head{display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,.07);border:1px solid rgba(255,214,10,.3);border-radius:14px;padding:8px 12px}
+.ml-versus{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;margin:8px 0}
+.ml-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:10px 8px}
+.ml-card.me{border-color:rgba(10,132,255,.65);background:rgba(10,132,255,.12)}
+.ml-card.enemy{border-color:rgba(255,69,58,.65);background:rgba(255,69,58,.12)}
+.ml-hp{height:8px;background:rgba(0,0,0,.5);border-radius:99px;overflow:hidden;margin-top:6px}
+.ml-hp i{display:block;height:100%;background:var(--ok);transition:width .25s}
+.ml-card.enemy .ml-hp i{background:var(--bad)}
+.ml-log{background:rgba(0,0,0,.45);border-radius:12px;padding:10px;font-size:12px;color:#e5e5ea;min-height:78px;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.st-lock{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 22px;text-align:center;background:#000}
+.st-hg{width:64px;height:64px;border-radius:18px;background:#1c1c1e;display:grid;place-items:center;margin-bottom:16px;color:#fff}
+.st-lock h2{font-size:24px;font-weight:700;margin-bottom:8px}
+.st-lock p{color:var(--mute);font-size:14px;line-height:1.45;margin:0 0 22px}
+.st-ok{width:100%;max-width:260px;background:#1c1c1e;color:var(--blue);border-radius:14px;padding:12px 16px;font-size:16px;font-weight:600}
+.g-input{width:100%;border:0;border-radius:12px;background:var(--panel);color:var(--ink);font:16px var(--body);padding:12px 14px;margin-bottom:10px}.g-btn{width:100%}
+/* sentuhan iOS 18 */
+.app span{border-radius:22.5%}
+.grow{display:flex;justify-content:center;align-items:flex-end;padding-bottom:10px}
+.grow::after{content:"🔍 Cari";font-size:12px;font-weight:600;color:#fff;background:rgba(255,255,255,.16);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-radius:99px;padding:5px 12px}
+.w{border-radius:22px}.dock{border-radius:34px}
+.ios.files,.ios.maps{--tint:#0a84ff}
+.ios h1{font-size:34px;letter-spacing:-.4px}
+.search,.msgs .search{border-radius:10px}
+.group,.card,.cp{border-radius:10px}
+.item{min-height:44px}
+header{background:rgba(28,28,30,.82);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+.btn{border-radius:14px}
+.banner{border-radius:24px}
+/* Pesan dan Peta mode gelap */
+#phone:has(.im-log) #bar{background:#161618}
+.msgs .edit-pill,.msgs .compose-btn{background:#1c1c1e;color:var(--blue)}.msgs .search{background:#1c1c1e}
+.im-head{background:#161618;border-bottom:1px solid #2c2c2e}
+.im-ava{width:50px;height:50px;font-size:21px;background:linear-gradient(#a8aebc,#858995)}
+.im-name{color:#fff;font-weight:400}.im-back{font-size:17px;white-space:nowrap}.im-back b{font-size:11px}
+.im-cam{background:none}
+.im-row.in .im-bubble,.im-row.in .im-bubble::before{background:#26262a;color:#fff}
+.im-stamp b{color:#86868b}.im-nar{background:#1c1c1e;color:#aeaeb2}
+.im-foot{background:#000;border-top:0}
+.im-plus{width:34px;height:34px;background:#26262a;color:#98989f}
+.im-pill{background:#111113;border:1px solid #3a3a3c;min-height:36px;cursor:text}
+.im-pill .im-draft{color:#fff}.im-pill .im-draft.empty{color:#6c6c70}
+.ios-kb{background:#1f1f21;border-top:0;margin:0 -12px -6px;padding:0 3px 8px;gap:10px}
+.kb-row{gap:6px}
+.kb-k{background:#6b6b6e;color:#fff;height:40px;font-size:21px;box-shadow:0 1px 0 #000;cursor:pointer}
+.kb-k.fn,.kb-k.ret{background:#474749;font-size:15px}.kb-k.sp{font-size:15px;max-width:190px}.kb-k.ret{max-width:88px}
+.kb-k.hit{background:#a5a5a8;color:#fff}.kb-k.ret.hit{background:var(--blue);color:#fff}
+.kb-sug{display:flex;padding:8px 0 0}.kb-sug span{flex:1;text-align:center;color:#fff;font-size:16px;border-left:1px solid #48484a;cursor:pointer}.kb-sug span:first-child{border:0}
+.kb-main{display:flex;flex-direction:column;gap:10px}
+.kb-emo{display:none;grid-template-columns:repeat(8,1fr);gap:4px;height:190px;overflow:auto}.kb-emo span{font-size:27px;text-align:center;line-height:38px;cursor:pointer}
+.ios-kb.emo .kb-main{display:none}.ios-kb.emo .kb-emo{display:grid}
+.kb-tools{display:flex;justify-content:space-between;padding:0 18px;font-size:24px;filter:grayscale(1)}.kb-tools span{cursor:pointer}
+.map{background:#1d1e22}.map::before{display:none}
+.map>svg{position:absolute;inset:0;width:100%;height:100%}
+.map #back{background:#2c2c2e;color:var(--blue);box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.pin{width:20px;height:20px;border-radius:50%;background:#007aff;border:3px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.35);transform:translate(-50%,-50%)}
+.map-tools{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;background:rgba(44,44,46,.94);border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.4)}.map-tools span{width:40px;height:40px;display:grid;place-items:center;color:#d1d1d6;font-weight:600}
+.map-temp{position:absolute;right:10px;bottom:10px;background:rgba(44,44,46,.94);border-radius:12px;padding:5px 10px;font-size:18px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.sheetbar{background:#121214;padding-top:6px;box-shadow:0 -2px 12px rgba(0,0,0,.08)}
+.sheetbar::before{content:"";display:block;width:36px;height:5px;border-radius:9px;background:#48484a;margin:0 auto 8px}
+.sheetbar .search{background:#2c2c2e}.sheetbar h3{margin:8px 4px 6px;font-size:16px;color:#86868b}
+.quick{background:#1c1c1e;border-radius:14px;padding:12px;margin-bottom:6px}.quick i{background:#2c2c2e;width:48px;height:48px;font-size:20px;color:#007aff}
+.sheetbar .group{background:#1c1c1e}
+/* layar kunci */
+#phone.locked #time{font-size:0}
+#phone.locked #time::after{content:"Tikus Kantor";font-size:14px;font-weight:500}
+#lock{padding:14px 16px 0;gap:0;text-shadow:none}
+#lock .date{font-size:20px;font-weight:600;color:#fff;white-space:pre}
+#lock .clock{font-size:104px;font-weight:600;line-height:1.05;letter-spacing:-2px;color:rgba(255,255,255,.8);font-variant-numeric:tabular-nums}
+#lock h1,#swipe br{display:none}
+#lock .notif{display:flex;gap:10px;align-items:center;margin-top:auto;padding:12px 14px;border-radius:24px;background:rgba(60,60,70,.5);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2)}
+.notif .ni{width:38px;height:38px;border-radius:9px;background:#30d158;display:grid;place-items:center;flex:none;overflow:hidden;position:relative;font-size:20px}
+.notif .ni img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.notif .nt{flex:1;min-width:0;font-size:14px;line-height:1.3}
+.notif .nh{display:flex;justify-content:space-between;font-size:15px}.notif em{font-style:normal;font-size:12px;opacity:.6}
+#swipe{margin-top:16px;padding-bottom:4px;font-size:0;opacity:1}
+#swipe .round{padding:0 24px}#swipe .round span{width:52px;height:52px;font-size:0;background:rgba(40,40,45,.5);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25)}
+#swipe .round svg{width:26px;height:26px}
+/* animasi ala iPhone */
+@media(prefers-reduced-motion:no-preference){
+.im-row,.im-who,.im-nar,.im-status{animation:iosPop .38s cubic-bezier(.2,.9,.3,1.15) backwards}
+.im-row.in{transform-origin:left bottom}.im-row.out{transform-origin:right bottom}
+@keyframes iosPop{from{opacity:0;transform:translateY(14px) scale(.85)}}
+.ios-kb.show{animation:iosUp .32s cubic-bezier(.2,.85,.25,1)}
+@keyframes iosUp{from{opacity:0;transform:translateY(60%)}}
+.actions .btn,.rate-box,#mlAct,[id^="vidByone"]{animation:iosRise .42s cubic-bezier(.2,.9,.3,1.1) backwards}
+@keyframes iosRise{from{opacity:0;transform:translateY(18px) scale(.96)}}
+button{transition:scale .18s cubic-bezier(.2,.8,.3,1),opacity .18s}
+button:active{scale:.94;opacity:.75}
+.row:active,.item:active,.cp:active{scale:.98}
+.banner{animation:iosDrop .5s cubic-bezier(.2,.9,.3,1.15)}
+@keyframes iosDrop{from{opacity:0;transform:translateY(-150%) scale(.9)}}
+}
+.ghost *{animation:none!important}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;500;600&display=swap">
+</head>
+<body>
+<div id="phone"><div id="bar"><span id="time">15:30</span><span id="sys"><span class="sig"><i style="height:4px"></i><i style="height:6px"></i><i style="height:9px"></i><i style="height:12px"></i></span><span class="net">5G</span><span class="bat"><i></i></span></span></div><div id="view"></div><div id="homebar"></div></div>
+<script>
+const $=s=>document.querySelector(s), view=$('#view');
+const KEY='tompel2-save';
+let S={ch:0,max:0};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+let run=0, ac;
+
+const dingAudio=new Audio('https://files.catbox.moe/qilyd8.mp3');
+dingAudio.preload='auto';
+let dingBuf=null;
+const sentAudio=new Audio('https://files.catbox.moe/7asa32.m4a');
+sentAudio.preload='auto';
+let sentBuf=null, sentTrimStart=0;
+
+function decodeAudioUrl(url,onReady){
+ fetch(url).then(r=>r.arrayBuffer()).then(buf=>{
+  ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+  return ac.decodeAudioData(buf);
+ }).then(decoded=>onReady(decoded)).catch(()=>{});
+}
+decodeAudioUrl('https://files.catbox.moe/qilyd8.mp3',d=>{dingBuf=d});
+decodeAudioUrl('https://files.catbox.moe/7asa32.m4a',d=>{
+ sentBuf=d;
+ const ch0=d.getChannelData(0);
+ for(let idx=0;idx<ch0.length;idx++){
+  if(Math.abs(ch0[idx])>0.015){sentTrimStart=Math.max(0,(idx/d.sampleRate)-0.008);break}
+ }
+});
+
+function ting(){
+ try{
+  if(dingBuf){
+   ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+   if(ac.state==='suspended')ac.resume();
+   const src=ac.createBufferSource();
+   src.buffer=dingBuf;
+   src.connect(ac.destination);
+   src.start(0);
+   return;
+  }
+  dingAudio.currentTime=0;
+  const p=dingAudio.play();
+  if(p&&p.catch)p.catch(()=>fallbackTing());
+ }catch(e){fallbackTing()}
+}
+function fallbackTing(){try{ac=ac||new AudioContext();ac.resume();const t=ac.currentTime;
+ for(const [f,v,at,dur] of [[1046.50,0.28,0,1.4],[2093.00,0.16,0,1.1],[3135.96,0.08,0,0.7]]){
+  const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.setValueAtTime(f,t+at);
+  g.gain.setValueAtTime(0.0001,t+at);g.gain.linearRampToValueAtTime(v,t+at+0.006);
+  g.gain.exponentialRampToValueAtTime(0.0001,t+at+dur);o.connect(g);g.connect(ac.destination);
+  o.start(t+at);o.stop(t+at+dur+0.05);
+ }}catch(e){}}
+
+function playSent(){
+ try{
+  if(sentBuf){
+   ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+   if(ac.state==='suspended')ac.resume();
+   const src=ac.createBufferSource();
+   src.buffer=sentBuf;
+   src.connect(ac.destination);
+   src.start(0,sentTrimStart);
+   return;
+  }
+  sentAudio.currentTime=0;
+  const p=sentAudio.play();
+  if(p&&p.catch)p.catch(()=>{});
+ }catch(e){}
+}
+
+addEventListener('pointerdown',()=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();dingAudio.load();sentAudio.load()}catch(e){}},{once:true});
+
+let bannerTimer;
+function hideBanner(){clearTimeout(bannerTimer);document.querySelectorAll('.banner').forEach(b=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return b.remove();b.style.pointerEvents='none';b.animate([{},{opacity:0,transform:'translateY(-150%)'}],{duration:260,easing:'ease-in',fill:'forwards'}).onfinish=()=>b.remove()})}
+function notify(i){
+ hideBanner();const c=CH[i], first=c.s.find(x=>Array.isArray(x)&&typeof x[1]==='string');
+ const msgIcon='https://i.pinimg.com/1200x/fb/bf/2e/fbbf2e92a18caf6395dcb61ad5a7ab9f.jpg';
+ const b=el(`<button class="banner"><span class="bi"><img src="${msgIcon}" alt="Pesan" onerror="this.parentElement.textContent='💬'"></span><span><span class="b-top"><b>${c.who}</b><em>now</em></span><span class="b-msg">${first?first[1]:c.t}</span></span></button>`);
+ let y=null;
+ b.onpointerdown=e=>{y=e.clientY;b.setPointerCapture(e.pointerId)};
+ b.onpointerup=e=>{if(y!==null&&y-e.clientY>20)hideBanner();y=null};
+ b.onclick=()=>{if(!b.isConnected)return;hideBanner();opened='Pesan';play(S.ch)};
+ $('#phone').appendChild(b);ting();
+ bannerTimer=setTimeout(hideBanner,8000);
+}
+
+const ML_ICON='https://i.pinimg.com/736x/01/05/e4/0105e440c87ec9e2ac94276ec88cf854.jpg';
+const F='Fatih',N='Dani',H='Hucing',B='Bahlil';
+let mlReadyForStory4=false;
+
+function notifyGameBanner(onAccept){
+ hideBanner();
+ const b=el(`<button class="banner"><span class="bi"><img src="${ML_ICON}" alt="MLBB" onerror="this.parentElement.textContent='🎮'"></span><span><span class="b-top"><b>Mobile Legends: Bang Bang</b><em>now</em></span><span class="b-msg">evos.dani13 mengundangmu untuk bermain di CUSTOM</span></span></button>`);
+ let y=null;
+ b.onpointerdown=e=>{y=e.clientY;b.setPointerCapture(e.pointerId)};
+ b.onpointerup=e=>{if(y!==null&&y-e.clientY>20)hideBanner();y=null};
+ b.onclick=()=>{if(!b.isConnected)return;hideBanner();onAccept()};
+ $('#phone').appendChild(b);ting();
+ bannerTimer=setTimeout(hideBanner,8000);
+}
+
+const CH=[
+{t:'Babak 1: Tantangan Byone',app:'Pesan',who:'Dani',ava:'D',s:[
+ [N,'Oi pel, mau byone ga? Mumpung ad waktu ni'],
+ [F,'Gas aj'],
+ [N,'Nanti yg kalah hapus ML, oke?'],
+ [F,'Gas, tapi jangan nangis ya 😂'],
+ [N,'Wkwk nantangin amat lu, ayo login'],
+ ['','Fatih pun berbisik ke tompel "Tom, bantu aku menjadi proplayer seperti ONIC SANZ untuk mengalahkan temanku" lalu tompelnya pun bergetar'],
+ [N,'Woi mana ko lu blm online, gw invite ya'],
+ ['invite1']
+]},
+{t:'Cerita 2: Skill Issue',app:'Pesan',who:'Dani',ava:'D',s:[
+ [N,'Njirlah ko gw kalah siiii'],
+ [F,'Wkwkw lo ny yg skil issue'],
+ [N,'Ko lu jago bgt tadi, biasanya juga mati selusin kan!?'],
+ [F,'Kan gw selalu improve gw sendiri, kaga kyk lu main ngasal 😂'],
+ [N,'Halah hoki aj lu'],
+ [F,'Wkwk btw mana ko lu belum hapus ML nya'],
+ [F,'Takut yaaaaa?? Yaudah gw kasih kesempatan ke elu, kita byone lagi, kalo lu kalah, lu hapus ML tanpa pengampunan 😂'],
+ [N,'Awas aj lu'],
+ [F,'Iyaa gw awasin 😂']
+]},
+{t:'Cerita 3: Chat di Kelas 7',app:'Pesan',who:'Kelas 7',ava:'🏫',s:[
+ [N,'Eh gw kemarin mabar sama Fatih, kalah anjir, dia kemarin jago bet'],
+ [H,'Lah ko bisa, emang lu ngapain?'],
+ [N,'Gw main kaya biasa jir padahal'],
+ [B,'Lo kali skil issue makanya poke'],
+ [N,'Lah gua mah jago'],
+ ['','tiba tiba ada fatih datang'],
+ [F,'Halo teman-teman, lagi bahas apa ya?'],
+ [N,'Ngapa lo kesini?'],
+ [F,'Wkwkw, cuma reminder aja, nanti sore sepulang sekolah byone lagi, kyk biasa yg kalah hapus ML 😂😂'],
+ [N,'S-siapa takut'],
+ [F,'Kalo g takut, gausah grogi gitu lh 😂'],
+ [N,'G-gw jamin lu klah dah pas byone nanti'],
+ [F,'Iyadeh sipaling, yaudah gw tinggal dulu, bye semuanya'],
+ ['','Fatih pun pergi'],
+ [H,'eh dani, tadi kenapa fatih kyk serius bgt ya?'],
+ [N,'H-halah dia cm jdi sok jagoan aj'],
+ [B,'Yaudah deh dan, semangat y lu byone nya'],
+ [N,'Iya makasih lil']
+]},
+{t:'Cerita 4: Byone Kedua & Diblokir',app:'Pesan',who:'Dani',ava:'D',s:[
+ [F,'Assalamualaikum dani, ayo by one'],
+ [N,'Waalaikumsalam, iy sebentar'],
+ [F,'Login'],
+ ['openml2'],
+ [F,'Dan, dan 😂😂😂'],
+ [F,'Ko kalah lagi dan'],
+ [N,'H-hoki aj lu'],
+ [F,'Wkwkw kan emng hoki'],
+ ['blocked'],
+ [F,'Dah cepat skrg hapus MLnya'],
+ [F,'Dan??????'],
+ [F,'Yah diblokir 😂']
+]},
+{t:'Cerita 5: Chat Kelas 7',app:'Pesan',who:'Kelas 7',ava:'🏫',s:[
+ [N,'Aelah sialan co'],
+ [H,'Kenapa lu dan?'],
+ [N,'Kemarin gw kalah byone lagi'],
+ [B,'Lah masa lu kalah sama fatih lagi?'],
+ [N,'Iya co mana ditagih suruh hapus ML lagi'],
+ [H,'Si fatih nyuruh lu hapus ml kah?'],
+ [N,'Iya gara gara gw taruhan kalo kalah byone hapus ML'],
+ [B,'Berarti elu yang salah, ngapain jg taruhan gituan'],
+ [N,'Tapi gw masih mau main ML lagi co'],
+ ['','tiba tiba fatih datang'],
+ [F,'Hallo Dani'],
+ [N,'M-mau ngapain lagi lu kesini!?'],
+ [F,'Wkwkw ko panik gitu mukanya'],
+ [F,'Cuma mau ingetin aja, jangan lupa HAPUS ML 🤣'],
+ ['','Dani pun terdiam sebentar'],
+ ['','Dani pun kabur karena ketakutan'],
+ [F,'Loh-loh, ko kabur?'],
+ [H,'Heh fatih lo gausah sok jagoan gitu deh'],
+ [B,'Iya bener gausah sok jagoan lu, lu kan bot'],
+ [F,'Ngapain kalian berdua ikut campur urusan gw sama dani?'],
+ [H,'Y-ya gapapa kan gw temennya dani'],
+ [F,'Apa mau ngajak byone kalian berdua?'],
+ [B,'Ya gw sama hucing setuju mau byone sama lo'],
+ ['','Hucing pun berbisik: eh maksudnya lu apa sih ko tiba tiba ajak byone si fatih'],
+ ['','Bahlil membalas dgn lirih: ya kan fatih aslinya hoki doang, udah lu nurut aj'],
+ ['','Hucing membalas: yaudah deh'],
+ [H,'iya sama gw juga'],
+ [F,'Bagus, biar adil byone 2 vs 1 ya'],
+ [H,'O-oke']
+]},
+{t:'Cerita 6: Grup Byone',app:'Pesan',who:'Grup Byone',ava:'🎮',s:[
+ ['','Fatih membuat Grup Byone dengan anggota Hucing dan Bahlil'],
+ [F,'P'],
+ [F,'Sini mutualan ML'],
+ [B,'1816292628 (19238)'],
+ [H,'Nama ml ku WuchingXieXie'],
+ [F,'Bentar ku add ML kalian dlu'],
+ ['wait3'],
+ [F,'Udah ku add ya, habis itu kalian gabung roomku'],
+ [H,'O-Oke'],
+ [F,'Hucing sama bahlil, gw sendiria'],
+ [B,'Okey'],
+ ['wait5_byone'],
+ [F,'Wkwkw kalian sama dani GA ADA BEDANYA'],
+ [F,'Skorny aj lebih parah 🤣 Gw 6 kalian 1'],
+ [B,'M-maafin gw tih gara gara kita remehin lu'],
+ [H,'S-sama gw juga'],
+ [B,'Lu mau maafin kita berdua ga?'],
+ ['choice_forgive']
+]},
+{t:'Cerita 7.1 (Ga dimaafin)',app:'Pesan',who:'Grup Byone',ava:'🎮',s:[
+ [F,'Ga, gw gabakal maafin kalian berdua, kalian berdua udh ngejek gw tompel dari kemarin'],
+ [H,'G-gue janji gabakal ngejek lu tompel lagi'],
+ [B,'S-sama gw juga'],
+ ['','(fatih pun berpikir)'],
+ [F,'Oke, gw bakal maafin kalian berdua, tapi ada syaratnya'],
+ [H,'A-apa syaratnya?'],
+ [F,'Kalian suruh dani buat hapus ML, bilang ini perintah dari gw'],
+ [B,'T-tapi dani kan temen gue'],
+ [F,'Bodo amat, kalian semua harus tagih si Dani, kalo kalian udah buat dani hapus ML, gw gendong kalian sampe Mythic Immortal bintang 200'],
+ [H,'O-oke tih'],
+ [B,'Y-yaudah tih']
+]},
+{t:'Cerita 7.2: Dimaafin',app:'Pesan',who:'Grup Byone',ava:'🎮',s:[
+ [F,'Ya udah gw maafin'],
+ [H,'B-beneran?'],
+ [F,'Iyaaa ciusss'],
+ [B,'M-makasih ya tih udah maafin gw sama hucing'],
+ [F,'Iya sama samaa, tapi kalian mau ga gw suruh?'],
+ [H,'Kenapa tih?'],
+ [F,'Kalian suruh dani hapus ML, bilang ini perintah dari gw'],
+ [B,'Oke aman aja tih'],
+ [F,'Nanti kalo dani hapus ML, nanti gw gendongin deh kalian berdua ke Mitik imo bintang 200'],
+ [H,'Beneran tih?'],
+ [F,'Iyaaaa benerrr'],
+ [H,'MAKASIH YA TIHHH'],
+ [B,'TIH GW GA SIA SIA MINTA MAAF KE ELU'],
+ [F,'Wkwkw iyaa']
+]},
+{t:'Cerita 8: Kelas 7',app:'Pesan',who:'Kelas 7',ava:'🏫',s:[
+ [N,'Eh kalian kenapa ga bales chat gw kemarin'],
+ [H,'G-gapapa'],
+ [B,'Dan, m-mending lo hapus ML aja deh'],
+ [N,'Lah kalian kenapa jadi gini dh'],
+ [H,'Gue disuruh sama Fatih'],
+ [N,'Lah ko kalian mau mau aj?'],
+ [B,'S-sebenarnya gw sama hucing 2vs1 kemarin sama Fatih, alhasil gw sama hucing kalah'],
+ [N,'ASTAGA KALIAN NGAPAIN SIH IKUT GITUAN'],
+ [H,'B-bahlil y-yang kemarin a-ajak'],
+ [N,'GOBLOK BANGET SIH LU LIL, LO NGAPAIN SIH AJAK BYONE FATIH SEGALA? UDAH TAU FATIH LAGI JAGO JAGO NYA MALAH MASIH DIAJAK BYONE, TOLOL LU'],
+ [B,'M-m-maaf dan'],
+ [N,'LO TEMEN TERGOBLOK TAU GA? MALES GW TEMENAN SAMA LO'],
+ [B,'P-please maafin gw, gw tau gw salah'],
+ ['','(Dani pun udah terlanjur marah besar, dan akhirnya meninggalkan hucing dan bahlil)'],
+ [B,'A-aduh gimana nih'],
+ [B,'Hucing, lo ngapain sih? Malah ngasih tau kalo gw yg ajak byone'],
+ [H,'Y-ya gw bilang fakta aj..'],
+ [H,'M-maafin gw ya lil..'],
+ [B,'Huft... Yaudah deh gw maafin lu'],
+ [H,'Tapi gimana nih dani udah terlanjur marah'],
+ [B,'Tanya aj yuk sm fatih siapa tau ada jalan'],
+ [H,'Y-yaudah deh']
+]},
+{t:'Cerita 9.1: Maafin',app:'Pesan',who:'Grup Byone',ava:'🎮',s:[
+ [B,'Tih, gawat tih'],
+ [H,'Dani marah besar sama kita'],
+ [F,'Lah kenapa?'],
+ [B,'Dia gamau temenan sama gw lagi gara gara gw ngajak lu byone'],
+ [F,'Wkwkw drama amat'],
+ [H,'Bantuin dong tih, lu kan baik'],
+ [F,'Yaudah, masukin dani ke grup'],
+ ['','(Hucing menambahkan Dani ke Grup Byone)'],
+ [N,'K-kok gw dimasukin sini?'],
+ [F,'Byone lagi sama gw'],
+ [N,'G-gak dulu deh tih, gw lagi sibuk'],
+ [F,'Sibuk apa takut? 😂'],
+ [N,'A-ampun tih, gw gamau hapus ML'],
+ [F,'Kalo lu menang, taruhannya batal semua'],
+ [N,'K-kalo gw kalah?'],
+ [F,'Lu baikan sama bahlil sama hucing'],
+ [N,'B-beneran itu doang? ML gw aman?'],
+ [F,'Aman'],
+ [N,'Y-yaudah... tapi pelan pelan ya tih']
+]},
+{t:'Cerita 9.2: Ga dimaafin',app:'Pesan',who:'Grup Byone',ava:'🎮',s:[
+ [B,'Tih, dani udah kita tagih'],
+ [F,'Terus? Udah dihapus?'],
+ [H,'B-belum tih, dia malah marah marah'],
+ [F,'Wkwkw yaudah, masukin dia ke grup'],
+ ['','(Bahlil menambahkan Dani ke Grup Byone)'],
+ [N,'A-apaan nih!?'],
+ [F,'Katanya gamau hapus ML?'],
+ [N,'B-bukan gitu tih, gw cuma...'],
+ [F,'Byone terakhir sama gw'],
+ ['','(Dani pun gemetaran)'],
+ [N,'J-jangan tih, please'],
+ [F,'Kalo lu kalah, hapus ML depan kita bertiga'],
+ [N,'K-kalo gw gamau?'],
+ ['','(tompelnya pun bergetar kencang)'],
+ [N,'I-IYA IYA GW MAU, ITU TOMPEL LU JANGAN GERAK GERAK'],
+ [F,'Wkwkw buruan login']
+]},
+{t:'Cerita 10.1: Baikan',app:'Pesan',who:'Grup Byone',ava:'🎮',s:[
+ [N,'K-kalah gw...'],
+ [F,'Wkwkw santai, ML lu aman'],
+ [N,'Beneran tih?'],
+ [F,'Iya, tapi baikan dulu sama bahlil'],
+ [B,'Dan, maafin gw ya udah ngajak fatih byone'],
+ [N,'Iya lil, gw juga minta maaf udah ngatain lu goblok'],
+ [B,'Wkwk gapapa dan'],
+ [N,'Tih, gw juga minta maaf udah remehin lu'],
+ [F,'Iya sama sama, gw maafin'],
+ [H,'GW GA DIAJAK NIH?'],
+ [N,'Wkwk iya cing, lu juga'],
+ [F,'Nah gitu dong, gas mabar berempat'],
+ ['','(tompelnya pun bergetar, terus tiba tiba diam)'],
+ [F,'Tom? TOM??']
+]},
+{t:'Cerita 10.2: Ampun',app:'Pesan',who:'Grup Byone',ava:'🎮',s:[
+ [N,'T-tih, ampun, jangan suruh gw hapus ML'],
+ [F,'Perjanjian kan perjanjian'],
+ [N,'Gw minta maaf tih, gw udah remehin lu'],
+ [B,'Maafin aj tih, kasian'],
+ [F,'Lah, lu belain dani?'],
+ [B,'Dia temen gw tih'],
+ [F,'...Yaudah, gw maafin. ML lu gausah dihapus'],
+ [N,'SERIUS TIH?? MAKASIH'],
+ [N,'Lil, maafin gw ya udah marahin lu'],
+ [B,'Iya dan, gw juga salah'],
+ [F,'Asal jangan ngejek tompel gw lagi'],
+ [N,'Siap tih, sumpah'],
+ ['','(tompelnya pun bergetar, terus tiba tiba diam)'],
+ [F,'Tom? TOM??']
+]}
+];
+
+function el(h){const d=document.createElement('div');d.innerHTML=h;return d.firstElementChild}
+let goingBack=false;
+document.addEventListener('click',e=>{goingBack=!!e.target.closest('#back')},true);
+function screen(h,wall){const slide=!wall&&view.classList.contains('inapp')&&!matchMedia('(prefers-reduced-motion:reduce)').matches;run++;view.innerHTML=h;if(slide){const x=goingBack?'-30%':'100%';for(const n of view.children)n.animate([{transform:`translateX(${x})`,opacity:.4},{transform:'none',opacity:1}],{duration:360,easing:'cubic-bezier(.2,.85,.25,1)'})}goingBack=false;$('#phone').classList.toggle('wall',!!wall);$('#phone').classList.toggle('locked',wall==='lock');view.classList.toggle('inapp',!wall)}
+
+let opened='';
+const EASE='cubic-bezier(.2,.85,.25,1)';
+const still=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+function ghost(cls){
+ document.querySelectorAll('.ghost').forEach(g=>g.remove());view.getAnimations().forEach(a=>a.cancel());
+ const g=el(`<div class="ghost ${cls}" aria-hidden="true" inert></div>`), c=view.cloneNode(true);
+ c.querySelectorAll('[id]:not(#stage)').forEach(n=>n.removeAttribute('id'));c.querySelectorAll('[data-a]').forEach(n=>n.removeAttribute('data-a'));
+ c.removeAttribute('id');c.className='gv';
+ c.style.cssText=`left:${view.offsetLeft}px;top:${view.offsetTop}px;width:${view.offsetWidth}px;height:${view.offsetHeight}px`;
+ g.appendChild(c);$('#phone').appendChild(g);return g;
+}
+function toIcon(icon){
+ const r=icon.getBoundingClientRect(), v=view.getBoundingClientRect();
+ return {transform:`translate(${r.left-v.left}px,${r.top-v.top}px) scale(${r.width/v.width},${r.height/v.height})`,borderRadius:'90px'};
+}
+function launch(button,show){
+ if(still())return show();
+ opened=button.dataset.a;
+ const from=toIcon(button.querySelector('span')), g=ghost('bg');
+ show();
+ view.animate([{...from,opacity:.3},{opacity:1,offset:.35},{transform:'none',borderRadius:'40px',opacity:1}],{duration:430,easing:EASE});
+ g.firstChild.style.transformOrigin='center';
+ g.firstChild.animate([{transform:'scale(1)',opacity:1},{transform:'scale(.9)',opacity:.3}],{duration:430,easing:EASE,fill:'forwards'}).onfinish=()=>g.remove();
+}
+function goHome(){
+ if(still())return home();
+ const g=ghost('top');
+ home();
+ const icon=view.querySelector(`[data-a="${opened}"] span`);
+ view.style.transformOrigin='center';
+ view.animate([{transform:'scale(.9)',opacity:.3},{transform:'none',opacity:1}],{duration:380,easing:EASE}).onfinish=()=>view.style.transformOrigin='';
+ g.firstChild.animate([{transform:'none',borderRadius:'40px',opacity:1},{opacity:1,offset:.6},{...(icon?toIcon(icon):{transform:'scale(.5)'}),opacity:0}],{duration:380,easing:EASE,fill:'forwards'}).onfinish=()=>g.remove();
+}
+
+function lock(){
+ screen(`<div class="center" id="lock"><div class="date">Minggu, 13 Desember</div><div class="clock">15:30</div><h1>Journey of Tompel 2</h1><div class="glass notif"><span class="ni">💬<img src="https://i.pinimg.com/1200x/fb/bf/2e/fbbf2e92a18caf6395dcb61ad5a7ab9f.jpg" alt="" onerror="this.remove()"></span><span class="nt"><span class="nh"><b>Dani</b><em>sekarang</em></span>Pesan Baru</span></div><button id="swipe"><div class="round" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M7 2h10v3l-2.500 4v11a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2V9L7 5z" fill="#fff"/><circle cx="12" cy="13" r="1.3" fill="#444"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M8.500 4h7l1.500 2.500h3a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8.500a2 2 0 0 1 2-2h3z" fill="#fff"/><circle cx="12" cy="13" r="3.800" fill="#fff" stroke="#444" stroke-width="1.800"/></svg></span></div><br>Usap ke atas untuk membuka</button></div>`,'lock');
+ const L=$('#lock');let y=null;
+ const open=()=>{L.style.transform='';home();if(!still())view.animate([{transform:'scale(1.15)',transformOrigin:'center',opacity:0},{transform:'none',transformOrigin:'center',opacity:1}],{duration:450,easing:EASE})};
+ L.onpointerdown=e=>{y=e.clientY;L.setPointerCapture(e.pointerId)};
+ L.onpointermove=e=>{if(y!==null)L.style.transform=`translateY(${Math.min(0,e.clientY-y)}px)`};
+ L.onpointerup=e=>{if(y===null)return;const d=y-e.clientY;y=null;if(d>80)open();else L.style.transform=''};
+ L.onpointercancel=()=>{y=null;L.style.transform=''};
+ $('#swipe').onkeydown=e=>{if(['Enter',' ','ArrowUp'].includes(e.key)){e.preventDefault();open()}};
+}
+
+function home(){
+ const done=S.ch>=CH.length, next=done?'':(mlReadyForStory4?'MobileLegends:BangBang':CH[S.ch].app);
+ const G=(d,f)=>d.startsWith('http')?`<img src="${d}" alt="" onerror="this.style.display='none'">`:(f?`<svg viewBox="0 0 60 60" aria-hidden="true">${d}</svg>`:`<svg viewBox="0 0 32 32" aria-hidden="true">${d}</svg>`);
+ const icon=([n,g,d,f])=>`<button class="app" data-a="${n}" aria-label="${n}"><span class="${f?'full':''}" style="--g:linear-gradient(${g})">${G(d,f)}</span><small>${n}</small>${n===next?'<b>1</b>':''}</button>`;
+ const top=[
+  ['Catatan','#fff,#fff','<rect width="60" height="15" fill="#ffd426"/><path d="M0 15h60" stroke="#c7c7cc" stroke-width="1"/><path d="M4 18h52" stroke="#c7c7cc" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="0.1 4.5"/><path d="M0 30h60M0 44h60" stroke="#d1d1d6" stroke-width="1"/>',1],
+  ['Galeri','#fff,#fff','https://i.pinimg.com/736x/d3/b7/05/d3b7052695dd06d3b47ee886cdfd8f6a.jpg',1],
+  ['Kalender','#2c2c2e,#0c0c0e','<text x="16" y="9" text-anchor="middle" font-size="8" fill="#ff453a">Minggu</text><text x="16" y="28" text-anchor="middle" font-size="21" fill="#fff">13</text>'],
+  ['Peta','#fff,#fff','<rect width="60" height="60" fill="#f2f2f7"/><path d="M0 0h16v14L0 5z" fill="#63e66a"/><path d="M0 24l16 10v26H0z" fill="#ff85c0"/><path d="M31 0h29v60H31z" fill="#4cd964"/><path d="M31 44l29 16H31z" fill="#ffd426"/><circle cx="60" cy="0" r="24" fill="none" stroke="#fff" stroke-width="12"/><circle cx="60" cy="0" r="24" fill="none" stroke="#c7c7cc" stroke-width="7"/><path d="M0 9l60 35" stroke="#fff" stroke-width="9"/><path d="M16 0h15v60H16z" fill="#fff"/><path d="M18 0h11v26H18z" fill="#007aff"/><circle cx="23.5" cy="36" r="14.5" fill="#fff"/><circle cx="23.5" cy="36" r="11.5" fill="#007aff"/><path d="M23.5 28.5l6 13-6-3-6 3z" fill="#fff" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/>',1],
+  ['File','#fff,#fff','https://i.pinimg.com/736x/1d/b4/34/1db434fca31cf95b393b404ddb138b16.jpg',1],
+  ['Surel','#1e78ff,#26c6ff','<rect x="9" y="16" width="42" height="28" rx="4" fill="#fff"/><path d="M10.5 17.5L30 33.5l19.5-16M10.5 42.5l13-12M49.5 42.5l-13-12" fill="none" stroke="#22a2ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>',1],
+  ['Kalkulator','#2c2c2e,#0c0c0e','https://i.pinimg.com/736x/52/b4/8d/52b48d5409a59a10f75f6e551f367a5b.jpg',1],
+  ['MobileLegends:BangBang','#0a1938,#1c4587',ML_ICON,1],
+  ['Google','#fff,#fff','https://i.pinimg.com/1200x/c1/5e/03/c15e03d9439a3343952816e52757de63.jpg',1]];
+ const ticks=Array.from({length:72},(_,i)=>`<line x1="30" y1="6.5" x2="30" y2="${i%2?'9.2':'10.8'}" stroke="#fff" stroke-width="${i%2?.7:1.1}" stroke-linecap="round" transform="rotate(${i*5} 30 30)"/>`).join('');
+ const compass=`<defs><linearGradient id="saf" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4ce0ff"/><stop offset="100%" stop-color="#1d62f0"/></linearGradient></defs><circle cx="30" cy="30" r="25.5" fill="url(#saf)"/>${ticks}<g transform="rotate(42 30 30)"><polygon points="30,10 33.6,30 26.4,30" fill="#ff3b30"/><polygon points="30,50 33.6,30 26.4,30" fill="#fff"/></g>`;
+ const dock=[
+  ['Telepon','#5be370,#0bc42d','https://i.pinimg.com/1200x/92/c5/a4/92c5a40e8b42a290c8a139398cf6bd04.jpg',1],
+  ['Pesan','#6cf07f,#12b930','https://i.pinimg.com/1200x/fb/bf/2e/fbbf2e92a18caf6395dcb61ad5a7ab9f.jpg',1],
+  ['Pengaturan','#e5e5ea,#8e8e93','https://i.pinimg.com/736x/47/07/58/470758d3a54275621d6cea1506449609.jpg',1],
+  ['Safari','#fff,#fff',compass,1]];
+ const days=['M','S','S','R','K','J','S'].map((d,i)=>`<i class="${i?'':'red'}">${d}</i>`).join('')+'<i></i><i></i>'+Array.from({length:31},(_,i)=>`<i class="${i===12?'now':(i+3)%7===1?'red':''}">${i+1}</i>`).join('');
+ screen(`<div class="widgets"><div class="w weather"><span>Cilacap</span><big>28°</big><span>⛅ Berawan</span></div><div class="w cal"><b>Desember</b><div>${days}</div></div></div><div class="apps">${top.map(icon).join('')}</div><div class="grow"></div><div class="dock">${dock.map(icon).join('')}</div>`,true);
+ view.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const a=b.dataset.a;launch(b,()=>{
+  if(a==='Pesan')messages();else if(a==='Kalkulator')calc();else if(a==='Peta')maps();else if(a==='File')files();else if(a==='Galeri')gallery();else if(a==='Catatan')notes();else if(a==='Safari')safari();else if(a==='Google')googleApp();else if(a==='Pengaturan')settings();else if(a==='Telepon')phoneApp();else if(a==='Surel')mailApp();else if(a==='MobileLegends:BangBang')mlbbApp();else if(a==='Kalender')page(a,'<div class="card"><b>Minggu, 13 Desember</b><br>Tantang Dani by one Mobile Legends pukul 15.30.</div>');else page(a,'<div class="nar">Belum ada yang baru di sini.</div>')})});
+}
+function googleApp(){
+ app('google',`<div class="nav">${back()}<span style="font-size:13px;color:var(--mute)">google.com</span></div><iframe title="Google" src="https://www.google.com/webhp?igu=1&hl=id&safe=active" sandbox="allow-scripts allow-same-origin allow-forms" referrerpolicy="no-referrer" style="flex:1;min-height:0;width:100%;border:0;background:#fff"></iframe>`);
+}
+function page(title,body){screen(`<header><button id="back">‹ Kembali</button><h2>${title}</h2></header><div class="scroll">${body}</div>`);$('#back').onclick=goHome}
+const back=(label='Beranda')=>`<button id="back">‹ ${label}</button>`;
+const search=t=>`<div class="search" aria-hidden="true">🔍 ${t}</div>`;
+function app(cls,html,onBack=goHome){screen(`<div class="ios ${cls}">${html}</div>`);const b=$('#back');if(b)b.onclick=onBack}
+
+function messages(){
+ const done=S.ch>=CH.length, now=done?'':CH[S.ch].who, m=S.max;
+ const threads=[['Mama 💛','👩','Pulang jangan sore-sore ya','Kemarin'],
+  ['Dani','D',m>=4?'Yah diblokir 😂':m>=2?'Iyaa gw awasin 😂':'Oi pel, mau byone ga? Mumpung ad waktu ni','15:30'],
+  m>=2&&['Kelas 7','🏫',m>=5?'O-oke':'Iya makasih lil','15:40'],
+  m>=5&&['Grup Byone','🎮','Lu mau maafin kita berdua ga?','15:50']].filter(Boolean);
+ if(now&&!threads.some(t=>t[0]===now))threads.push([now,CH[S.ch].ava||'💬','','Sekarang']);
+ threads.sort((a,b)=>(b[0]===now)-(a[0]===now));
+ app('msgs',`<div class="nav"><span class="edit-pill" aria-hidden="true">Edit</span><span class="compose-btn" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></span></div><div class="body"><h1>Pesan</h1><div class="search" aria-hidden="true"><span>🔍 Cari</span><span>🎙️</span></div>${threads.map(([n,a,pre,when])=>`<button class="row ${n===now?'new':''}" data-t="${n}"><i class="dot"></i><span class="ava">${a}</span><span class="txt"><b>${n}<small>${n===now?'Sekarang':when} ›</small></b><span>${n===now?(CH[S.ch].s.find(x=>Array.isArray(x)&&typeof x[1]==='string')?.[1]||'Pesan baru'):pre}</span></span></button>`).join('')}</div>`);
+ view.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const n=b.dataset.t;
+  if(n===now)return play(S.ch);
+  const t=threads.find(x=>x[0]===n);
+  screen(`<div class="im-head"><button id="back" class="im-back">‹ Pesan</button><div class="im-center"><span class="im-ava">${t[1]}</span><span class="im-name">${n} <span>›</span></span></div><span class="im-cam" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span></div><div class="im-log"><div class="im-stamp"><b>iMessage</b>${t[3]}</div><div class="im-row in"><span class="im-mini-ava">${t[1]}</span><div class="im-bubble">${t[2]}</div></div></div><div class="im-foot"><div class="im-bar"><span class="im-plus">+</span><div class="im-pill"><span>iMessage</span><span class="im-send-ico">↑</span></div></div></div>`);$('#back').onclick=messages});
+}
+
+function maps(){
+ const places=[['🏠','Rumah Fatih','Titik awal'],['🏡','Rumah Dani','1,1 km · tempat mabar'],['🏫','SMP Negeri 5','1,3 km'],['🔮','Rumah Pak Dukun','2,1 km · ujung gang']];
+ const road=[30,85,140,195,250,305].map(y=>`<path d="M-40 ${y}L440 ${y+110}M-40 ${y+170}L440 ${y-20}" />`).join('');
+ const tag=(x,y,c,t)=>`<circle cx="${x}" cy="${y}" r="9" fill="${c}" stroke="#fff" stroke-width="2"/><text x="${x+13}" y="${y+4}" fill="${c}" font-size="11" font-weight="600" stroke="#1d1e22" stroke-width="3" paint-order="stroke">${t}</text>`;
+ const art=`<svg viewBox="0 0 360 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M250 0h110v90l-90 20z" fill="#1f3a28"/><path d="M-10 250q120-50 200 0t190-30v34q-100 60-190 20t-200 20z" fill="#17324f"/><g stroke="#16171a" stroke-width="9" fill="none">${road}</g><g stroke="#3a3c42" stroke-width="6" fill="none">${road}</g>${tag(70,70,'#8e5bd6','Rumah Fatih')}${tag(215,175,'#e8892b','Rumah Dani')}${tag(60,200,'#8a6d4a','SMP Negeri 5')}${tag(230,65,'#c4447f','Rumah Pak Dukun')}</svg>`;
+ app('maps',`<div class="map">${art}${back()}<div class="map-tools" aria-hidden="true"><span>🗺️</span><span>➤</span><span>3D</span></div><div class="map-temp" aria-hidden="true">☁️ 28°</div><span class="pin"></span></div><div class="sheetbar">${search('Cari di Peta')}<h3>Koleksi</h3><div class="quick"><span><i>🏠</i>Rumah</span><span><i>🏫</i>Sekolah</span><span><i>＋</i>Tambah</span></div><h3>Terakhir dilihat</h3><div class="group">${places.map(([i,n,d])=>`<button class="item" data-p="${n}"><i>${i}</i><span><b>${n}</b><small>${d}</small></span></button>`).join('')}</div></div>`);
+ view.querySelectorAll('[data-p]').forEach((b,i)=>b.onclick=()=>{const p=view.querySelector('.pin');p.style.left=[50,64,28,72][i]+'%';p.style.top=[42,56,25,30][i]+'%'});
+}
+
+function notes(){
+ const g=[['Hari Ini',[['Misi Hari Ini','15:30','Tantang Dani by one ML. Kalah = hapus ML!'],['Mode ONIC SANZ','15:35','Bisik ke Tompel: "Tom, bantu aku menjadi proplayer seperti ONIC SANZ untuk mengalahkan temanku"']]],
+  ['Kemarin',[['Catatan Tompel 1','Kemarin','Dani, Hucing, Bahlil sudah kena mental oleh Tompel Raksasa.']]],
+  ['7 Hari Terakhir',[['PR Bahasa Indonesia','Rabu','Tulis karangan tentang pengalaman liburan, minimal 3 paragraf.'],['Utang jajan','Senin','Hucing masih utang 2 gorengan.']]]];
+ let n=0;
+ const html=g.map(([h,l])=>{n+=l.length;return `<h3>${h}</h3><div class="group">${l.map(([t,w,x])=>`<button class="item note" data-n="${t}" data-x="${x.replace(/"/g,'&quot;')}"><span><b>${t}</b><small>${w} &nbsp;${x}</small><small>🗀 Catatan</small></span></button>`).join('')}</div>`}).join('');
+ app('notes',`<div class="nav">${back()}<span aria-hidden="true">⋯</span></div><div class="body"><h1>Catatan</h1>${search('Cari')}${html}</div><div class="foot">${n} Catatan</div>`);
+ view.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{const {n:t,x}=b.dataset;app('notes',`<div class="nav">${back('Catatan')}</div><div class="body"><h1>${t}</h1><p></p></div>`,notes);view.querySelector('p').textContent=x});
+}
+
+function gallery(){
+ const img=(u,c)=>`<img src="${u}" alt="${c}" onerror="this.style.display='none'">`;
+ const list=[
+  ['Lunox',img('https://i.pinimg.com/736x/f7/36/54/f736545eee3409dc719c057296ad6902.jpg','Lunox')],
+  ['Foto 1',img('https://i.pinimg.com/736x/2c/b8/07/2cb807a7dcedd6d8e5a1832c4c629c96.jpg','Foto 1')],
+  ['Foto 2',img('https://i.pinimg.com/736x/fe/90/79/fe9079cf10060336c142dd5dbfc0a4f0.jpg','Foto 2')],
+  ['Foto 3',img('https://i.pinimg.com/736x/d0/75/d9/d075d94ede497f336161393b5549cbbc.jpg','Foto 3')],
+  ['Foto 4',img('https://i.pinimg.com/736x/24/e9/17/24e917b5173ed00f24f8081d146b15e9.jpg','Foto 4')],
+  ['Foto 5',img('https://i.pinimg.com/736x/1c/f2/1c/1cf21c4ca9254a5abb0a447ce20eee98.jpg','Foto 5')]
+ ];
+ app('photos',`<div class="nav">${back()}<span class="chip" aria-hidden="true">Pilih</span></div><h1>Galeri</h1><div class="body"><div class="grid">${list.map(([c,s],i)=>`<button data-g="${i}" aria-label="${c}">${s}</button>`).join('')}</div></div><div class="seg" aria-hidden="true"><span>Tahun</span><span>Bulan</span><b>Semua</b></div>`);
+ view.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{const [c,s]=list[b.dataset.g];app('photos',`<div class="nav">${back('Galeri')}</div><div class="big">${s}<span>${c}</span></div>`,gallery)});
+}
+
+function files(){
+ const fav=[['🏆','replay_1v1_evos_dani13','Fatih menang telak atas evos.dani13!'],['🎵','lagu_sisir_patah','Isinya cuma bunyi KREK diulang-ulang.'],['📄','mantra_dukun','Assasalama Siheru Wanpis Sihitunung Sahita Tompelalu Hujah!!']];
+ const item=([i,n,x])=>`<button class="item" data-x="${x}" data-n="${n}"><i>${i}</i><span><b>${n}</b></span></button>`;
+ app('files',`<div class="nav">${back()}<span aria-hidden="true">⋯</span></div><div class="body"><h1>Telusuri</h1>${search('Cari')}<h3>Lokasi</h3><div class="group">${[['☁️','Drive Awan','Kosong. Kuota habis.'],['📱','Di HP Ini','Cuma ada replay MLBB.'],['🗑️','Baru Dihapus','foto_botak_sebelum_terapi.jpg']].map(item).join('')}</div><h3>Favorit</h3><div class="group">${fav.map(item).join('')}</div></div><div class="tabs" aria-hidden="true"><span>🕘<br>Terbaru</span><span>👥<br>Dibagikan</span><b>📁<br>Telusuri</b></div>`);
+ view.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{const {n,x}=b.dataset;app('files',`<div class="nav">${back('Telusuri')}</div><div class="body"><h1>${n}</h1><p>${x}</p></div>`,files)});
+}
+
+function calc(){
+ let cur='0', prev=null, op=null, fresh=false;
+ const keys=['AC','±','%','÷','7','8','9','×','4','5','6','−','1','2','3','+','0',',','='];
+ app('calc',`<div class="nav">${back()}</div><div class="out" aria-live="polite"></div><div class="keys">${keys.map(k=>`<button data-k="${k}" class="${'÷×−+='.includes(k)?'op':['AC','±','%'].includes(k)?'fn':k==='0'?'zero':''}">${k}</button>`).join('')}</div>`);
+ const out=view.querySelector('.out');
+ const clean=n=>Number.isFinite(n)?String(+n.toPrecision(12)):'Error';
+ const show=()=>{
+  let t=cur;
+  if(t!=='Error'&&!t.includes('e')){const [a,b]=t.split('.');t=(a.startsWith('-')?'-':'')+Math.abs(+a).toLocaleString('id-ID')+(b===undefined?'':','+b)}
+  else t=t.replace('.',',');
+  out.textContent=t;out.style.fontSize=Math.min(72,600/t.length)+'px';
+  view.querySelectorAll('.op').forEach(b=>b.classList.toggle('on',fresh&&b.dataset.k===op));
+  view.querySelector('[data-k="AC"],[data-k="C"]').textContent=cur==='0'?'AC':'C';
+ };
+ const runCalc=()=>{const a=prev,b=+cur;return clean(op==='+'?a+b:op==='−'?a-b:op==='×'?a*b:a/b)};
+ view.querySelectorAll('[data-k]').forEach(btn=>btn.onclick=()=>{
+  const k=btn.dataset.k;
+  if(cur==='Error'&&k!=='AC'){cur='0';prev=op=null;fresh=false}
+  if(/^\d$/.test(k)){if(fresh){cur=k;fresh=false}else if(cur.replace(/\D/g,'').length<12)cur=cur==='0'?k:cur==='-0'?'-'+k:cur+k}
+  else if(k===','){if(fresh){cur='0.';fresh=false}else if(!cur.includes('.'))cur+='.'}
+  else if(k==='AC'){if(cur==='0'){prev=op=null}cur='0';fresh=false}
+  else if(k==='±'){cur=cur.startsWith('-')?cur.slice(1):'-'+cur}
+  else if(k==='%'){cur=clean(+cur/100)}
+  else if(k==='='){if(op){cur=runCalc();prev=op=null;fresh=true}}
+  else{if(op&&!fresh)cur=runCalc();prev=+cur;op=k;fresh=true}
+  show();
+ });
+ show();
+}
+
+function safari(){
+ const I=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+ screen(`<div class="web"><h2>🚩 Checkpoint</h2><p>Pilih babak yang mau kamu mainkan lagi.</p>${CH.map((c,i)=>`<button class="cp" data-c="${i}" ${i>S.max?'disabled':''}><i>${i+1}</i><span><b>${i>S.max?'Terkunci 🔒':c.t}</b><small>${i>S.max?'Selesaikan babak sebelumnya':i<S.max?'Sudah selesai':'Belum selesai'}</small></span></button>`).join('')}</div><div class="chrome"><div class="url"><span>ᴀA</span><span>🔒 checkpoint.tompel2</span><span>↻</span></div><div class="tools"><button id="back" aria-label="Kembali">${I('M15 5l-7 7 7 7')}</button><button disabled aria-label="Maju">${I('M9 5l7 7-7 7')}</button><button disabled aria-label="Bagikan">${I('M12 15V3m-4 4l4-4 4 4M6 11H5v10h14V11h-1')}</button><button disabled aria-label="Markah">${I('M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zv14')}</button><button disabled aria-label="Tab">${I('M8 8h12v12H8zM4 16V4h12')}</button></div></div>`);
+ $('#back').onclick=goHome;
+ view.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{S.ch=+b.dataset.c;save();home()})}
+
+function settings(){
+ const ico=(bg,svg)=>`<span class="s-ico" style="background:${bg}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${svg}</svg></span>`;
+ const gearSvg='<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>';
+ const groups=[
+  [
+   [ico('#ff9500','<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" fill="currentColor" stroke="none"/>'),'Mode Pesawat',''],
+   [ico('#0a84ff','<path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1" fill="currentColor"/>'),'Wi-Fi','Rumah'],
+   [ico('#0a84ff','<path d="m7 7 10 10-5 5V2l5 5L7 17"/>'),'Bluetooth','Nyala'],
+   [ico('#30d158','<path d="M2 20h.01M7 20v-4M12 20v-8M17 20V8M22 20V4" stroke-width="2.5"/>'),'Seluler','']
+  ],
+  [
+   [ico('#ff3b30','<path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>'),'Pemberitahuan',''],
+   [ico('#ff2d55','<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>'),'Bunyi & Haptik',''],
+   [ico('#5e5ce6','<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" fill="currentColor"/>'),'Fokus',''],
+   [ico('#5e5ce6','<path d="M5 22h14M5 2h14M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/>'),'Durasi Layar','']
+  ],
+  [
+   [ico('#8e8e93',gearSvg),'Umum','','general'],
+   [ico('#8e8e93','<line x1="4" y1="8" x2="20" y2="8"/><circle cx="15" cy="8" r="2.5" fill="#8e8e93"/><line x1="4" y1="16" x2="20" y2="16"/><circle cx="9" cy="16" r="2.5" fill="#8e8e93"/>'),'Pusat Kontrol','']
+  ]
+ ];
+ const renderGroup=list=>`<div class="group">${list.map(([ic,name,val,id])=>`<button class="s-row" ${id?`data-sub="${id}"`:''}>${ic}<span class="lbl">${name}</span>${val?`<span class="val">${val}</span>`:''}<span class="chev">›</span></button>`).join('')}</div>`;
+ const aboutView=()=>{
+  const aGroups=[
+   [
+    ['Nama','Journey of Tompel 2',0],
+    ['Versi iOS','Bahagian 2',1],
+    ['Nama Model','iPhone 15 Pro',0],
+    ['Developer','@nyongoraurus on tiktok',0],
+    ['Nomor Seri','K2QX4FP279',0]
+   ],
+   [
+    ['Lagu','0',0],
+    ['Video','0',0],
+    ['Foto','6',0],
+    ['Aplikasi','12',0],
+    ['Kapasitas','994,66 GB',0],
+    ['Tersedia','218,08 GB',0]
+   ]
+  ];
+  const renderAbout=list=>`<div class="group">${list.map(([k,v,arr])=>`<div class="a-row"><span>${k}</span><span class="val">${v}${arr?'<span class="chev">›</span>':''}</span></div>`).join('')}</div>`;
+  app('settings',`<div class="about-nav"><button id="back" class="back-pill" aria-label="Kembali">‹</button><h2>Mengenai</h2><span></span></div><div class="body">${aGroups.map(renderAbout).join('')}<div class="group"><div class="a-row"><span>Pengaturan Kepercayaan Sertifikat</span><span class="chev">›</span></div></div></div>`,generalView);
+ };
+ const generalView=()=>{
+  const gGroups=[
+   [[ico('#8e8e93','<rect x="4" y="4" width="16" height="16" rx="3" stroke-dasharray="3 2"/><path d="M9.5 9.5a2.5 2.5 0 0 1 4.8 1c0 1.5-2.3 2-2.3 3.5"/><circle cx="12" cy="17" r=".8" fill="currentColor"/>'),'Mengenai','','about']],
+   [[ico('#8e8e93','<path d="M4 8V6a2 2 0 0 1 2-2h2M4 16v2a2 2 0 0 0 2 2h2M16 4h2a2 2 0 0 1 2 2v2M16 20h2a2 2 0 0 0 2-2v-2"/><circle cx="12" cy="12" r="3"/>'),'Tangkapan Layar','']],
+   [
+    [ico('#8e8e93','<circle cx="12" cy="8" r="3"/><path d="M12 11v6M12 14h2M6 20h12"/>'),'Isi-Auto & Kata Sandi',''],
+    [ico('#0a84ff','<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><line x1="9" y1="7" x2="15" y2="7"/>'),'Kamus',''],
+    [ico('#8e8e93','<text x="12" y="16" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor" stroke="none">Aa</text>'),'Font',''],
+    [ico('#8e8e93','<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8"/>'),'Papan Ketik',''],
+    [ico('#0a84ff','<circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>'),'Bahasa & Wilayah','']
+   ]
+  ];
+  app('settings',`<div class="nav"><button id="back" class="back-pill" aria-label="Kembali">‹</button></div><div class="body"><div class="gen-hero"><div class="g-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${gearSvg}</svg></div><h2>Umum</h2><p>Kelola pengaturan keseluruhan dan preferensi untuk iPhone, seperti pembaruan perangkat lunak, bahasa perangkat, CarPlay, AirDrop, dan lainnya.</p></div>${gGroups.map(renderGroup).join('')}</div>`,settings);
+  const abtBtn=view.querySelector('[data-sub="about"]');if(abtBtn)abtBtn.onclick=aboutView;
+ };
+ app('settings',`<div class="nav">${back()}</div><div class="body"><h1>Pengaturan</h1>${search('Cari')}<div class="group"><button class="profile-row"><span class="fa-ava">FA</span><span class="profile-info"><b>Fatih Abdul</b><small>Akun Apple, iCloud, Media &amp; Pembelian</small></span><span class="chev">›</span></button></div>${groups.map(renderGroup).join('')}</div>`);
+ const genBtn=view.querySelector('[data-sub="general"]');if(genBtn)genBtn.onclick=generalView;
+}
+
+function phoneApp(tab='recents'){
+ const contacts=[
+  ['bahlil smp5','0812-7741-9021'],
+  ['bapakku','0811-2309-8812'],
+  ['dani smp5','0857-4410-2239'],
+  ['hucing smp5','0813-9082-1145'],
+  ['ibuku','0812-8834-5501'],
+  ['om','0821-6650-3390'],
+  ['pak dukun','0899-0013-1313'],
+  ['tante','0878-5512-7740']
+ ];
+ const recents=[
+  ['dani smp5','ponsel','Hari ini',0],
+  ['ibuku','ponsel','Hari ini',0],
+  ['hucing smp5','ponsel','Kemarin',0],
+  ['bahlil smp5','ponsel','Sabtu',1],
+  ['pak dukun','ponsel','Jumat',0]
+ ];
+ const calling=(name,num)=>{
+  app('phone-app',`<div class="call-modal"><div><div class="ava" style="width:76px;height:76px;font-size:30px;margin:0 auto 14px">${name[0].toUpperCase()}</div><h2 style="font-size:26px;font-weight:500">${name}</h2><p style="color:var(--mute);margin-top:4px">${num?num+' · ':''}memanggil...</p></div><button class="call-end" id="endCall" aria-label="Tutup Panggilan"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M12 9c-1.6 0-3.15.25-4.6.72v3.1c0 .39-.23.74-.56.9-.98.49-1.87 1.12-2.66 1.85-.18.18-.43.28-.7.28-.28 0-.53-.11-.71-.29L.29 13.08a.956.956 0 0 1-.29-.7c0-.28.11-.53.29-.71C3.34 8.78 7.46 7 12 7s8.66 1.78 11.71 4.67c.18.18.29.43.29.71 0 .28-.11.53-.29.71l-2.48 2.48c-.18.18-.43.29-.71.29-.27 0-.52-.11-.7-.28a11.27 11.27 0 0 0-2.67-1.85.996.996 0 0 1-.56-.9v-3.1C15.15 9.25 13.6 9 12 9z"/></svg></button></div>`,()=>phoneApp(tab));
+  $('#endCall').onclick=()=>phoneApp(tab);
+ };
+ const tabBar=`<div class="p-tabs">
+  <button data-pt="fav" class="${tab==='fav'?'on':''}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>Favorit</button>
+  <button data-pt="recents" class="${tab==='recents'?'on':''}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Terbaru</button>
+  <button data-pt="contacts" class="${tab==='contacts'?'on':''}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-4.42 0-8 1.79-8 4v2h16v-2c0-2.21-3.58-4-8-4z"/></svg>Kontak</button>
+  <button data-pt="keypad" class="${tab==='keypad'?'on':''}"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="5" r="1.7"/><circle cx="12" cy="5" r="1.7"/><circle cx="18" cy="5" r="1.7"/><circle cx="6" cy="10.5" r="1.7"/><circle cx="12" cy="10.5" r="1.7"/><circle cx="18" cy="10.5" r="1.7"/><circle cx="6" cy="16" r="1.7"/><circle cx="12" cy="16" r="1.7"/><circle cx="18" cy="16" r="1.7"/><circle cx="12" cy="21" r="1.7"/></svg>Papan Tombol</button>
+  <button data-pt="vm" class="${tab==='vm'?'on':''}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="12" r="4"/><circle cx="18" cy="12" r="4"/><line x1="6" y1="16" x2="18" y2="16"/></svg>Pesan Suara</button>
+ </div>`;
+ let body='';
+ if(tab==='recents'){
+  body=`<div class="nav">${back()}<span style="font-size:16px">Edit</span></div><div class="body"><h1>Terbaru</h1>${recents.map(([n,t,w,miss])=>`<button class="p-rec ${miss?'miss':''}" data-call="${n}"><span><span class="p-name">${n}</span><small>${t}</small></span><span class="p-time">${w}<i class="p-info">i</i></span></button>`).join('')}</div>`;
+ }else if(tab==='contacts'){
+  body=`<div class="nav">${back()}<span style="font-size:22px">＋</span></div><div class="body"><h1>Kontak</h1>${search('Cari')}<div class="group">${contacts.map(([n,num])=>`<button class="item" data-call="${n}" data-num="${num}"><span><b>${n}</b><small>${num}</small></span></button>`).join('')}</div></div>`;
+ }else if(tab==='fav'){
+  body=`<div class="nav">${back()}<span style="font-size:22px">＋</span></div><div class="body"><h1>Favorit</h1><div class="group">${contacts.filter(([n])=>['ibuku','bapakku','pak dukun'].includes(n)).map(([n,num])=>`<button class="item" data-call="${n}" data-num="${num}"><span><b>${n}</b><small>ponsel · ${num}</small></span></button>`).join('')}</div></div>`;
+ }else if(tab==='keypad'){
+  const keys=[['1',''],['2','ABC'],['3','DEF'],['4','GHI'],['5','JKL'],['6','MNO'],['7','PQRS'],['8','TUV'],['9','WXYZ'],['*',''],['0','+'],['#','']];
+  body=`<div class="nav">${back()}</div><div class="kp-wrap"><div class="kp-num" id="kpOut"></div><div class="kp-grid">${keys.map(([d,l])=>`<button class="kp-btn" data-d="${d}"><b>${d}</b><small>${l}</small></button>`).join('')}<span></span><button class="kp-call" id="kpCall" aria-label="Panggil"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></button><button class="kp-del" id="kpDel" aria-label="Hapus">⌫</button></div></div>`;
+ }else{
+  body=`<div class="nav">${back()}</div><div class="body"><h1>Pesan Suara</h1><div class="nar" style="margin-top:40px">Tidak ada pesan suara</div></div>`;
+ }
+ app('phone-app',body+tabBar);
+ view.querySelectorAll('[data-pt]').forEach(b=>b.onclick=()=>phoneApp(b.dataset.pt));
+ view.querySelectorAll('[data-call]').forEach(b=>b.onclick=()=>{
+  const n=b.dataset.call, f=contacts.find(c=>c[0]===n);
+  calling(n,b.dataset.num||(f?f[1]:''));
+ });
+ if(tab==='keypad'){
+  let num='';const out=$('#kpOut');
+  view.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{if(num.length<15){num+=b.dataset.d;out.textContent=num}});
+  $('#kpDel').onclick=()=>{num=num.slice(0,-1);out.textContent=num};
+  $('#kpCall').onclick=()=>{if(num)calling(num,'')};
+ }
+}
+
+function mailApp(){
+ const mails=[
+  ['Moonton Games','noreply@mobilelegends.com','Undangan Custom Room & Peringkat Ranked','15:30',1,
+   'Halo Fatih Abdul,\n\nPemain evos.dani13 menantang Anda dalam mode Custom 1v1.\nPeringkat saat ini: Mythical Glory 55 Bintang.\n\nSelamat bertanding di Land of Dawn!'],
+  ['Pak Dukun Official','pakdukun@kemenyan.id','Aktivasi Mode Pro Player Tompel','Kemarin',0,
+   'Halo Fatih Abdul,\n\nTompel saktimu kini mendukung mode fokus reaksi pro player.\nCukup bisikkan perintah kepada Tom sebelum bertanding.'],
+  ['Apple Account','no_reply@email.apple.com','Informasi Akun Apple Anda','Sabtu',0,
+   'Halo Fatih Abdul,\n\nAkun Apple Anda (fatih.abdul@icloud.com) aktif di iPhone 15 Pro ("Journey of Tompel 2").']
+ ];
+ const readSet=new Set();
+ const inbox=()=>{
+  const unread=mails.filter((m,idx)=>m[4]&&!readSet.has(idx)).length;
+  app('mail-app',`<div class="nav">${back()}<span style="font-size:16px">Edit</span></div><div class="body"><h1>Semua Kotak Masuk</h1>${search('Cari')}${mails.map(([from,,subj,time,isNew,body],i)=>`<button class="m-row" data-m="${i}"><span class="m-dot ${isNew&&!readSet.has(i)?'':'read'}"></span><div class="m-body"><div class="m-top"><b>${from}</b><small>${time} ›</small></div><div class="m-sub">${subj}</div><div class="m-pre">${body.replace(/\n+/g,' ')}</div></div></button>`).join('')}</div><div class="m-foot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><line x1="8" y1="10" x2="16" y2="10"/><line x1="10" y1="14" x2="14" y2="14"/></svg><span>${unread?unread+' Belum Dibaca':'Baru Saja Diperbarui'}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>`);
+  view.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{
+   const idx=+b.dataset.m;readSet.add(idx);
+   const [from,addr,subj,time,,body]=mails[idx];
+   app('mail-app',`<div class="nav">${back('Semua Kotak Masuk')}<span></span></div><div class="body"><div class="m-detail-head"><div class="m-detail-top"><span class="m-ava">${from[0]}</span><div style="flex:1;min-width:0"><div class="m-top"><b>${from}</b><small>${time}</small></div><small style="color:var(--mute);display:block">Kepada: Fatih Abdul &lt;${addr}&gt;</small></div></div><div class="m-detail-subj">${subj}</div></div><p style="font-size:15px;line-height:1.5">${body}</p></div><div class="m-foot"><span>🗑️</span><span>📁</span><span>↩️</span><span>✏️</span></div>`,inbox);
+  });
+ };
+ inbox();
+}
+
+function mlbbApp(fromStory1=false){
+ if(!fromStory1 && !mlReadyForStory4){
+  screen(`<div class="st-lock"><div class="st-hg"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 22h14M5 2h14M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/></svg></div><h2>Batas Waktu</h2><p>Anda telah mencapai batas Anda untuk MobileLegends:BangBang.</p><button class="st-ok" id="stOk">OKE</button></div>`);
+  $('#stOk').onclick=goHome;
+  return;
+ }
+ const slot=(n,next)=>{
+  let left=5;
+  screen(`<div class="ml-arena">
+   <div id="vidByone${n}" style="flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center;background:#000;border-radius:16px;color:var(--mute)"><span>Byone sedang berlangsung, tunggu</span><b id="mlCount" style="font-size:72px;font-weight:200;color:#fff;font-variant-numeric:tabular-nums">${left}</b><span>detik</span></div>
+   <button class="btn" id="mlAct" disabled style="opacity:.45">✔ Selesai &amp; Kembali ke Chat Dani</button>
+  </div>`);
+  const tick=setInterval(()=>{
+   const c=document.getElementById('mlCount'),btn=document.getElementById('mlAct');
+   if(!c||!btn)return clearInterval(tick);
+   left--;c.textContent=Math.max(left,0);
+   if(left<=0){clearInterval(tick);btn.disabled=false;btn.style.opacity='';btn.onclick=next}
+  },1000);
+ };
+ if(fromStory1){
+  slot(1,()=>{S.ch=1;S.max=Math.max(S.max,1);save();play(1)});
+  return;
+ }
+ // Cerita 4: Byone kedua melawan Dani
+ mlReadyForStory4=false;
+ slot(2,()=>play(3,4));
+}
+
+const KB_ROWS=[
+ ['q','w','e','r','t','y','u','i','o','p'],
+ ['a','s','d','f','g','h','j','k','l'],
+ ['⇧','z','x','c','v','b','n','m','⌫'],
+ ['123','space','kirim']
+];
+function buildKbHtml(){
+ const emo='😀 😃 😄 😁 😆 😅 🤣 😂 🙂 😉 😊 😍 🥰 😘 😜 🤪 😎 🤩 🥳 😏 😒 🙄 😬 😔 😴 🤒 🤯 😱 😨 😰 😢 😭 😤 😡 🥺 🤔 🤫 🤭 👻 💀 👍 👎 👏 🙏 💪 👀 🔥 ✨ 💯 ❤️ 💔 🎮 🏆 📱 🧙 💈'.split(' ');
+ return `<div class="ios-kb" id="iosKb"><div class="kb-sug"><span data-w="Gw">Gw</span><span data-w="Lu">Lu</span><span data-w="Wkwk">Wkwk</span></div><div class="kb-main">${KB_ROWS.map(r=>`<div class="kb-row">${r.map(k=>{
+  const cls=k==='space'?'kb-k sp':k==='kirim'?'kb-k ret':(k==='⇧'||k==='⌫'||k==='123')?'kb-k fn':'kb-k';
+  const lbl=k==='space'?'spasi':k;
+  return `<span class="${cls}" data-key="${k}">${lbl}</span>`;
+ }).join('')}</div>`).join('')}</div><div class="kb-emo">${emo.map(e=>`<span data-e="${e}">${e}</span>`).join('')}</div><div class="kb-tools"><span data-emo role="button" aria-label="Emoji">😀</span><span aria-hidden="true">🎤</span></div></div>`;
+}
+
+function play(i,startP=0){
+ hideBanner();let c=CH[i];
+ const avaChar=c.ava||(c.who==='Dani'?'D':c.who==='Kelas 7'?'🏫':'🎮');
+ const unreadLeft=Math.max(0,CH.length-i-1);
+ screen(`<div class="im-head"><button id="back" class="im-back">‹${unreadLeft?`<b>${unreadLeft}</b>`:' Pesan'}</button><div class="im-center"><span class="im-ava">${avaChar}</span><span class="im-name">${c.who} <span>›</span></span></div><span class="im-cam" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span></div><div class="im-log" id="log" aria-live="polite"><div class="im-stamp"><b>iMessage</b>Hari ini 15.30</div></div><div class="im-foot"><div id="act" class="actions" style="padding:0"></div><div class="im-bar" id="imBar"><span class="im-plus">+</span><div class="im-pill"><span class="im-draft empty" id="imDraft">iMessage</span><span class="im-send-ico" id="imSend">↑</span></div></div>${buildKbHtml()}</div>`);
+ $('#back').onclick=messages;
+ const id=run, log=$('#log'), act=$('#act'), kb=$('#iosKb'), draft=$('#imDraft'), sendIco=$('#imSend');
+ let p=0, last='', lastStatus=null, isBlocked=false;
+ const ini=w=>w.split(/[\s,]+/).filter(Boolean).slice(0,2).map(x=>x[0]).join('').toUpperCase()||'?';
+ const add=(who,text)=>{
+  if(lastStatus){lastStatus.remove();lastStatus=null}
+  if(!who){
+   last='';
+   log.appendChild(el(`<div class="im-nar">${text}</div>`));
+  }else if(who===F){
+   last=F;
+   log.appendChild(el(`<div class="im-row out"><div class="im-bubble">${text}</div></div>`));
+   lastStatus=el(`<div class="im-status">${isBlocked?'Terkirim':'Dibaca'}</div>`);
+   log.appendChild(lastStatus);
+  }else{
+   if(who!==last)log.appendChild(el(`<div class="im-who">${who}</div>`));
+   last=who;
+   log.appendChild(el(`<div class="im-row in"><span class="im-mini-ava">${ini(who)}</span><div class="im-bubble">${text}</div></div>`));
+  }
+  log.scrollTop=log.scrollHeight;
+ };
+ const btn=(label,fn,cls='')=>{const b=el(`<button class="btn ${cls}">${label}</button>`);b.onclick=fn;act.appendChild(b);return b};
+
+ function flashKey(ch){
+  const low=(ch||'').toLowerCase();
+  const keyName=low===' '?'space':/[a-z]/.test(low)?low:'';
+  if(!keyName)return;
+  const kEl=kb.querySelector(`[data-key="${keyName}"]`);
+  if(kEl){kEl.classList.add('hit');setTimeout(()=>kEl.classList.remove('hit'),95)}
+ }
+
+  let typing=false, mine='';
+ const showMine=()=>{draft.classList.toggle('empty',!mine);draft.textContent=mine||'iMessage'};
+ $('.im-pill').onclick=e=>{
+  if(typing)return;
+  if(e.target.closest('#imSend')){if(mine.trim()){add(F,mine.replace(/&/g,'&amp;').replace(/</g,'&lt;'));mine='';showMine()}return}
+  kb.classList.add('show');log.scrollTop=log.scrollHeight;
+ };
+ log.onclick=()=>{if(!typing)kb.classList.remove('show','emo')};
+ kb.onclick=e=>{
+  const t=e.target.closest('span');if(!t||typing)return;
+  if(t.hasAttribute('data-emo'))return void kb.classList.toggle('emo');
+  const k=t.dataset.key;
+  if(t.dataset.e)mine+=t.dataset.e;
+  else if(t.dataset.w)mine+=t.dataset.w+' ';
+  else if(k==='kirim')return void $('.im-pill #imSend').click();
+  else if(k==='⌫')mine=Array.from(mine).slice(0,-1).join('');
+  else if(k==='space')mine+=' ';
+  else if(k&&/^[a-z]$/.test(k))mine+=k;
+  showMine();
+ };
+
+ function typeAndSend(text,done){
+  if(id!==run)return;
+  typing=true;mine='';kb.classList.remove('emo');
+  kb.classList.add('show');
+  draft.classList.remove('empty');
+  let idx=0;
+  const stepChar=()=>{
+   if(id!==run)return;
+   if(idx<text.length){
+    const ch=text[idx++];
+    flashKey(ch);
+    draft.innerHTML=text.slice(0,idx).replace(/</g,'&lt;')+'<span class="im-caret"></span>';
+    log.scrollTop=log.scrollHeight;
+    setTimeout(stepChar,80+Math.random()*80);
+   }else{
+    const retEl=kb.querySelector('[data-key="kirim"]');
+    if(retEl)retEl.classList.add('hit');
+    sendIco.classList.add('pop');
+    playSent();
+    setTimeout(()=>{
+     if(id!==run)return;
+     if(retEl)retEl.classList.remove('hit');
+     sendIco.classList.remove('pop');
+     kb.classList.remove('show');
+     draft.classList.add('empty');
+     draft.textContent='iMessage';
+     add(F,text);
+     typing=false;
+     setTimeout(()=>{if(id===run)done()},550);
+    },220);
+   }
+  };
+  setTimeout(stepChar,350);
+ }
+
+ function showTypingAndReceive(who,text,done){
+  if(id!==run)return;
+  if(lastStatus){lastStatus.remove();lastStatus=null}
+  let whoEl=null;
+  if(who!==last){
+   whoEl=el(`<div class="im-who">${who}</div>`);
+   log.appendChild(whoEl);
+  }
+  const typRow=el(`<div class="im-row in"><span class="im-mini-ava">${ini(who)}</span><div class="im-bubble im-typing" aria-label="${who} sedang mengetik"><i></i><i></i><i></i></div></div>`);
+  log.appendChild(typRow);
+  log.scrollTop=log.scrollHeight;
+  const typeDur=Math.min(2600,Math.max(900,text.length*45));
+  setTimeout(()=>{
+   if(id!==run)return;
+   if(whoEl)whoEl.remove();
+   typRow.remove();
+   add(who,text);
+   const readPause=Math.min(1300,Math.max(650,text.length*20));
+   setTimeout(()=>{if(id===run)done()},readPause);
+  },typeDur);
+ }
+
+ function showRating(){
+  act.innerHTML='';
+  const bar=$('#imBar');if(bar)bar.style.display='none';
+  let star=0;
+  const box=el(`<div class="rate-box">
+   <h3>⭐ Rating Journey of Tompel 2</h3>
+   <p>Pilih bintang 1 sampai 5 secara jujur ya!</p>
+   <div class="stars" role="radiogroup" aria-label="Pilih rating bintang">${[1,2,3,4,5].map(n=>`<button type="button" data-star="${n}" aria-label="${n} bintang">★</button>`).join('')}</div>
+   <div class="r-field"><label for="rName">Nama kamu (wajib)</label><input id="rName" type="text" placeholder="Tulis namamu di sini..."></div>
+   <div class="r-field" id="rReasonWrap" style="display:none"><label for="rReason" id="rReasonLbl">Alasan kenapa kasih bintang segitu (wajib)</label><textarea id="rReason" placeholder="Tulis alasan atau masukanmu untuk bahan evaluasi..."></textarea></div>
+   <div class="r-err" id="rErr"></div>
+   <button type="button" class="btn" id="rSend">Kirim Evaluasi &amp; Selesai ✔</button>
+  </div>`);
+  log.appendChild(box);
+  log.scrollTop=log.scrollHeight;
+  const errEl=box.querySelector('#rErr');
+  const reasonWrap=box.querySelector('#rReasonWrap');
+  const reasonLbl=box.querySelector('#rReasonLbl');
+  box.querySelectorAll('[data-star]').forEach(sb=>sb.onclick=()=>{
+   star=+sb.dataset.star;
+   errEl.textContent='';
+   box.querySelectorAll('[data-star]').forEach(x=>x.classList.toggle('on',+x.dataset.star<=star));
+   if(star>=1&&star<=3){
+    reasonWrap.style.display='flex';
+    reasonLbl.textContent=`Kenapa kasih bintang ${star}? Tulis alasannya ya (wajib):`;
+   }else{
+    reasonWrap.style.display='flex';
+    reasonLbl.textContent='Kesan / pesan evaluasi (wajib diisi):';
+   }
+   log.scrollTop=log.scrollHeight;
+  });
+  box.querySelector('#rSend').onclick=async()=>{
+   const nama=box.querySelector('#rName').value.trim();
+   const alasan=box.querySelector('#rReason').value.trim();
+   if(!star){errEl.textContent='Silakan pilih bintang 1 sampai 5 terlebih dahulu!';return}
+   if(!nama){errEl.textContent='Nama kamu wajib diisi ya!';return}
+   if(!alasan){errEl.textContent=star<=3?'Karena memberi bintang 1–3, alasannya wajib diisi ya!':'Kesan / pesan evaluasi wajib diisi ya!';return}
+   const sendBtn=box.querySelector('#rSend');
+   sendBtn.disabled=true;
+   sendBtn.textContent='Mengirim evaluasi...';
+   errEl.textContent='';
+   const SHEET_WEBHOOK_URL='https://script.google.com/macros/s/AKfycbwNTd2p-oGZ0DHULtv3vl_TYPzCSgsqADb85gAZArTdge3OXWO_5yEgLw8ve3qpNdKk/exec';
+   const payload={
+    waktu:new Date().toLocaleString('id-ID'),
+    nama,
+    rating:star,
+    alasan
+   };
+   try{
+    if(!SHEET_WEBHOOK_URL||SHEET_WEBHOOK_URL.includes('PASTE_URL')){
+     const localLogs=JSON.parse(localStorage.getItem('tompel2-reviews')||'[]');
+     localLogs.push(payload);
+     localStorage.setItem('tompel2-reviews',JSON.stringify(localLogs));
+    }else{
+     await fetch(SHEET_WEBHOOK_URL,{
+      method:'POST',
+      mode:'no-cors',
+      headers:{'Content-Type':'text/plain;charset=utf-8'},
+      body:JSON.stringify(payload)
+     });
+    }
+    box.innerHTML=`<h3>Terima kasih, ${nama}! 🙏</h3><p>Rating ${star}/5 dan masukan evaluasimu sudah tersimpan.</p><button type="button" class="btn" id="rDone">Kembali ke Layar Utama</button>`;
+    box.querySelector('#rDone').onclick=goHome;
+    log.scrollTop=log.scrollHeight;
+   }catch(e){
+    sendBtn.disabled=false;
+    sendBtn.textContent='Coba Kirim Lagi ✔';
+    errEl.textContent='Gagal mengirim evaluasi: '+(e.message||'Periksa koneksi internetmu lalu coba lagi.');
+   }
+  };
+ }
+
+ function step(){
+  if(id!==run)return;act.innerHTML='';
+  const x=c.s[p++];
+  if(x===undefined){
+   if(i===6||i===7)S.pick=i;
+   const nx=i===6?8:i===8?(S.pick===6?10:9):i===9?11:i===10?12:i>=11?CH.length:i+1;
+   S.ch=nx;S.max=Math.max(S.max,nx);save();
+   if(nx<CH.length){
+    setTimeout(()=>{if(S.ch===nx)notify(nx)},500);
+    btn('Babak selesai ✔',messages);
+   }else{
+    showRating();
+   }
+   return;
+  }
+  const [k,v]=x;
+  if(k==='invite1'){
+   notifyGameBanner(()=>mlbbApp(true));
+   return;
+  }
+  if(k==='openml2'){
+   mlReadyForStory4=true;
+   add('','Kembali ke Layar Utama dan buka aplikasi MobileLegends:BangBang secara mandiri!');
+   btn('🏠 Kembali ke Layar Utama',goHome);
+   return;
+  }
+  if(k==='blocked'){
+   isBlocked=true;
+   add('','Dani memblokir nomor Fatih (status chat Fatih berubah menjadi Terkirim)');
+   setTimeout(()=>{if(id===run)step()},800);
+   return;
+  }
+  if(k==='wait3'){
+   add('','⏳ Menunggu 3 detik...');
+   setTimeout(()=>{if(id===run)step()},3000);
+   return;
+  }
+  if(k==='wait5_byone'){
+   const box=el('<div class="im-nar" style="background:rgba(10,132,255,.22);border:1px solid rgba(10,132,255,.45);color:#fff;padding:10px 14px">⚔️ Fatih, Hucing, dan Bahlil sedang Byone. Silahkan tunggu 5 detik dan nantikan kemenangannya! (<b id="cnt5">5</b>d)</div>');
+   log.appendChild(box);
+   log.scrollTop=log.scrollHeight;
+   let s5=5;
+   const t5=setInterval(()=>{
+    if(id!==run)return clearInterval(t5);
+    s5--;
+    const c5=box.querySelector('#cnt5');
+    if(s5>0){if(c5)c5.textContent=s5}
+    else{clearInterval(t5);step()}
+   },1000);
+   return;
+  }
+  if(k==='choice_forgive'){
+   add('','Pilih keputusan Fatih untuk Hucing & Bahlil:');
+   btn('✔ Maafin',()=>{S.ch=7;S.max=Math.max(S.max,7);save();i=7;c=CH[i];p=0;step()});
+   btn('✖ Ga dimaafin',()=>{S.ch=6;S.max=Math.max(S.max,6);save();i=6;c=CH[i];p=0;step()},'bad');
+   return;
+  }
+  if(k===F){
+   typeAndSend(v,step);
+   return;
+  }
+  if(k===''){
+   add(k,v);
+   const delay=Math.min(1500,Math.max(900,v.length*22));
+   setTimeout(()=>{if(id===run)step()},delay);
+   return;
+  }
+  showTypingAndReceive(k,v,step);
+ }
+ if(startP>0){
+  for(let q=0;q<startP;q++){
+   const prev=c.s[q];
+   if(Array.isArray(prev)&&typeof prev[1]==='string')add(prev[0],prev[1]);
+  }
+  p=startP;
+ }
+ step();
+}
+
+{const h=$('#homebar'), go=()=>{if(view.classList.contains('inapp'))goHome()};let y=null;
+ h.onpointerdown=e=>{y=e.clientY;h.setPointerCapture(e.pointerId)};h.onpointerup=e=>{if(y!==null&&y-e.clientY>30)go();y=null};h.onpointercancel=()=>{y=null}}
+lock();
+</script>
+<script>
+/* jam, tanggal, dan cuaca realtime */
+(()=>{
+const HARI=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'];
+const BULAN=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+let w=null;
+const set=(sel,t)=>document.querySelectorAll(sel).forEach(n=>{if(n.textContent!==t)n.textContent=t});
+function live(){
+ const d=new Date(), y=d.getFullYear(), m=d.getMonth(), t=d.getDate(), hari=HARI[d.getDay()];
+ const jam=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
+ set('#time,#phone .clock',jam);
+ set('#lock .date',`${hari}, ${t} ${BULAN[m]}`+(w&&w.hum!=null?`   💧 ${w.hum}%`:''));
+ const icon=document.querySelectorAll('[data-a="Kalender"] svg text');
+ if(icon.length===2){icon[0].textContent=hari;icon[1].textContent=t}
+ const cal=document.querySelector('#view .w.cal'), key=`${y}-${m}-${t}`;
+ if(cal&&cal.dataset.k!==key){
+  cal.dataset.k=key;
+  const first=new Date(y,m,1).getDay(), n=new Date(y,m+1,0).getDate();
+  cal.innerHTML=`<b>${BULAN[m]}</b><div>`+['M','S','S','R','K','J','S'].map((x,i)=>`<i class="${i?'':'red'}">${x}</i>`).join('')+'<i></i>'.repeat(first)+Array.from({length:n},(_,i)=>`<i class="${i+1===t?'now':(first+i)%7===0?'red':''}">${i+1}</i>`).join('')+'</div>';
+ }
+ if(w){
+  set('#view .weather big',w.temp+'°');
+  set('#view .weather span:last-child',w.text);
+  set('#view .map-temp',w.text.split(' ')[0]+' '+w.temp+'°');
+ }
+}
+async function cuaca(){
+ try{
+  const r=await fetch('https://api.open-meteo.com/v1/forecast?latitude=-7.73&longitude=109.01&current=temperature_2m,weather_code,is_day,relative_humidity_2m');
+  if(!r.ok)return;
+  const c=(await r.json()).current, k=c.weather_code;
+  const text=k===0?(c.is_day?'☀️ Cerah':'🌙 Cerah'):k<3?'⛅ Cerah berawan':k===3?'☁️ Berawan':k<50?'🌫️ Berkabut':k>=95?'⛈️ Badai petir':'🌧️ Hujan';
+  w={temp:Math.round(c.temperature_2m),text,hum:c.relative_humidity_2m};live();
+ }catch(e){}
+}
+const asli=screen;
+screen=function(...a){asli.apply(this,a);live()};
+live();cuaca();setInterval(live,1000);setInterval(cuaca,600000);
+})();
+</script>
+
+</body>
+</html>
